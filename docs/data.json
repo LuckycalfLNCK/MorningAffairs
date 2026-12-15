@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T09:55:20.376531+08:00",
+  "generated_at": "2026-12-15T09:55:58.653738+08:00",
   "period": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-15T09:55:20.376531+08:00",
+    "end": "2026-12-15T09:55:58.653738+08:00",
     "label": "14 Dec – 15 Dec 2026 SGT"
   },
-  "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz. Epic Games releases Unreal Engine 5.9 with AI tools for developers Chosunbiz The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker. The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios Rogueliker Unreal Engine 5.9 has been released, featuring support for AI agents - Game World Observer. Unreal Engine 5.9 has been released, featuring support for AI agents Game World Observer",
+  "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker Unreal Engine 5.9 has been released, featuring support for AI agents - Game World Observer",
   "items": [
     {
       "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
@@ -174,6 +174,18 @@
       "published": "2026-12-14T23:07:35+00:00",
       "published_ts": 1797289655.0,
       "score": 0
+    },
+    {
+      "title": "This indie arcade bar in Brooklyn is a queer gaming hub - Gay City News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aEpXOGlBZDNTTlJGZE1zZHRJUURGTTQ5SzdrUzZHNXJaQURxNXlWeVROTXBySXAxOGxNRW5KQTZHVFZtM0VhQ0xGUC1UclE5NkluY2ZkR3IyWTdpajJLcG8wTjlGTXdxZ0kxOUpyS2pmd2Jpb0E?oc=5",
+      "summary": "This indie arcade bar in Brooklyn is a queer gaming hub Gay City News",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Indie development",
+      "section": "games",
+      "category": "Indie development",
+      "published": "2026-12-14T22:50:25+00:00",
+      "published_ts": 1797288625.0,
+      "score": 3
     },
     {
       "title": "US signs trade deals with India, Vietnam on G20 summit sidelines",
@@ -536,6 +548,18 @@
       "score": 0
     },
     {
+      "title": "Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDR3SExlTWRVbTJ3TU9IVm1faWFMRFFLYmc2d2I5bXU0dGt2ZHlVaE80c2dZb2E1WHdTVUkwZk5vZGM1Qk1rT3hCUzNNZS1namU2UThGM0VJTjZHcUlRSm9zSEZnMDdPa0h1a0V5VElUSGZJcHBCdjR1UkJQSE1SLQ?oc=5",
+      "summary": "Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T18:58:49+00:00",
+      "published_ts": 1797274729.0,
+      "score": 1
+    },
+    {
       "title": "Trump Media shareholders approve fusion energy merger, sources say",
       "url": "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
       "summary": "Open the source for the full announcement or discussion.",
@@ -726,6 +750,18 @@
       "published": "2026-12-14T17:03:56+00:00",
       "published_ts": 1797267836.0,
       "score": 0
+    },
+    {
+      "title": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVW9VSlZPRUhSZTVaR1Y4UGU4SFBZSEpYWm9ncjNEc0ZpejNKeWFKcDQ2VnVRTVBCWGdPaDcyVGpTenNibHRwYmkwazlmTmpaZlpBV3VhY3ZHUER6ekdfeU4xQ08wUmVvTGRFUnNtTnhwdDRjWXJaQkMySEF4dHRrUDc0X2Fhc3dPRHE0?oc=5",
+      "summary": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T17:00:51+00:00",
+      "published_ts": 1797267651.0,
+      "score": 1
     },
     {
       "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
@@ -1170,6 +1206,18 @@
       "published": "2026-12-14T10:34:00+00:00",
       "published_ts": 1797244440.0,
       "score": 2
+    },
+    {
+      "title": "WATCH: xQc tried to build a Snowboarding game solely relying on AI Swarms then ended up deleting it after - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbUdoQWZrcnYzQUhHVzV1WENlem9rX0R4cmhYUjNGYTNybkpmWXppN1JGZE5tSExYenBGaVNpRUdRbnBDQjdESzNDRnRUTEVfd3ZPMU9FN0V2QWQyNmMtaGxxTGZmT2Q0bzNwNGx3NEJ5UWZibG5WemhxZGRWTEV6SXNhMXhZbW1oZmV1em5VNWtFelcxMnRobm5GRXlneGt3S0VxbXRBakotZmZXdnlPc2U3NGNpVGZlUlNhSGJHQXJkOVF2cW1CbTNUM2pQUmlSekJ2N2dsLWRfQW5PbmUza2tOUGZNUnZGcU10Z2N4U0R6MUhVbGs1eW1KUG1PNEN0UEdaemNiemFGMERNTWpWcUk5cG9Zclh0Q0xUV2twcEhEY2x10gGqAkFVX3lxTE1yT0MyZ2p5cng1OGZiY1c0cWZIMTA3YzRxVW5lQTNOQjRQakJPMXNrUzMxZzVENDNlZHV3X3BLVTBoT1JZeXNFUXBmeXd2cjUzdm1xeEIxN0dXZGVMVFhrTDFQMGQ4WTlVSUs0VDViSWI1MVpib0gtSVdLMW5vNlpVRGt4RHotbUJ0dThlQkZrNnBGTzE3cHhmY3RUWXdELTJKdlB0WG1pOWxDLU4wa182anlnbTQ2YnBSekxyZ1dkMEM3RGxiYjBTSWl5TlU0a1liZTZSLTNQdk8zeEwtRWZnRG5nY1ZEY0hqX0RuTURxdlctaUExbmhVVVc5dFJHa1dmLUhsbWRUX1poVHQtdFB6U0xKMVlDc251OTJVbjdVVUt2aWpzMVpjZmc?oc=5",
+      "summary": "WATCH: xQc tried to build a Snowboarding game solely relying on AI Swarms then ended up deleting it after The Economic Times",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Game engines",
+      "section": "games",
+      "category": "Engines & tools",
+      "published": "2026-12-14T10:14:59+00:00",
+      "published_ts": 1797243299.0,
+      "score": 3
     },
     {
       "title": "CNA Explains: What's behind the recent wave of cyberattacks?",
@@ -1718,8 +1766,8 @@
       "price": 127.53,
       "currency": "USD",
       "price_usd": 127.53,
-      "price_sgd": 165.752,
-      "usd_sgd": 1.29971,
+      "price_sgd": 165.7469,
+      "usd_sgd": 1.29967,
       "change_pct": 1.56,
       "week_change_pct": -8.13,
       "sparkline": [
@@ -1748,9 +1796,9 @@
       "symbol": "D05.SI",
       "price": 61.59,
       "currency": "SGD",
-      "price_usd": 47.3875,
+      "price_usd": 47.389,
       "price_sgd": 61.59,
-      "usd_sgd": 1.29971,
+      "usd_sgd": 1.29967,
       "change_pct": -1.31,
       "week_change_pct": -5.97,
       "sparkline": [
