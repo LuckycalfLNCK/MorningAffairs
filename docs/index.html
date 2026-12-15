@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827"><title>GameScope — Morning Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="mark">G</div><div><strong>GameScope</strong><small>Morning intelligence for game makers</small></div></div><div class="topmeta"><span id="digestDate">Loading digest…</span><span class="status" id="status">Checking feed</span></div></header>
+<main>
+  <section class="hero"><div><p class="eyebrow">YOUR DAILY BRIEFING · SINGAPORE</p><h1>Good morning.</h1><p class="sub" id="summaryLine">Indie games, developers, world affairs and markets — in one place.</p></div><div class="hero-time"><strong>08:45</strong><span>DAILY TARGET · SGT</span></div></section>
+  <section class="stats" id="stats"></section>
+  <nav class="tabs" id="tabs"><button class="active" data-tab="all">For you</button><button data-tab="games">Games & studios</button><button data-tab="social">Developers</button><button data-tab="world">World & Singapore</button><button data-tab="finance">Markets</button></nav>
+  <section class="toolbar"><input id="search" type="search" placeholder="Search headlines, studios, games…"><select id="sort"><option value="newest">Newest first</option><option value="important">Priority first</option></select><span id="count"></span></section>
+  <section class="content-grid"><div><div class="section-head"><div><p class="eyebrow">THE FEED</p><h2 id="feedTitle">Today's briefing</h2></div><span class="muted" id="rangeLabel">Previous Singapore calendar day</span></div><div id="feed" class="feed"><div class="empty">No digest has been generated yet. Run the collector or wait for the scheduled workflow.</div></div></div>
+  <aside><div class="sidecard"><p class="eyebrow">WATCHLIST</p><h3>Markets to watch</h3><div id="markets" class="markets"><p class="muted">Market snapshots will appear after the first collection.</p></div><p class="fine">Quotes may be delayed. Always check the exchange or broker before acting.</p></div><div class="sidecard"><p class="eyebrow">YOUR SOURCES</p><h3>Coverage notes</h3><ul class="source-notes"><li>Steam announcements & game updates</li><li>Indie and development publications</li><li>Public developer social feeds</li><li>CNA, global and Singapore news</li><li>DBS and NVIDIA market data</li></ul></div><div class="sidecard"><p class="eyebrow">PERSONALISE</p><h3>Add developers</h3><p class="muted">Edit <code>config/sources.json</code> to add Bluesky handles, YouTube channels, Reddit communities and RSS feeds.</p></div></aside></section>
+  <footer><span>GameScope · Free, open-source personal project</span><span id="updated">Waiting for first update</span></footer>
+</main><script src="app.js"></script></body></html>
