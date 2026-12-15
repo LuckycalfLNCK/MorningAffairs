@@ -1,4 +1,4 @@
-name: Build daily GameScope digest
+name: Build daily MorningAffairs digest
 on:
   schedule:
     # 00:10 UTC = 08:10 Singapore time. GitHub scheduled jobs are best-effort.
