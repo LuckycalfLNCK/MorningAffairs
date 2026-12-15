@@ -175,9 +175,14 @@ def main():
             seen.add(key)
             unique.append(item)
     top = sorted(unique, key=lambda row: row.get("score", 0), reverse=True)[:3]
-    quick_summary = ("This morning: " + " ".join(
-        f'{row["title"]}. {row["summary"]}' for row in top
-    )) if top else "Your briefing is ready. Check back after the next collection for fresh headlines."
+    quick_parts = []
+    for row in top:
+        detail = row.get("summary", "")
+        if detail.lower().startswith(row["title"].lower()[:45]):
+            quick_parts.append(row["title"])
+        else:
+            quick_parts.append(f'{row["title"]} — {detail}')
+    quick_summary = ("This morning: " + " ".join(quick_parts)) if quick_parts else "Your briefing is ready. Check back after the next collection for fresh headlines."
     data = {
         "generated_at": LOCAL_NOW.isoformat(),
         "period": {"start": START.isoformat(), "end": LOCAL_NOW.isoformat(),
