@@ -134,3 +134,37 @@ aside{max-width:168px}
     min-height:32px;
   }
 }
+
+/* Calendar fills the activity card's inner area; sidebar itself stays the same width */
+#checkinCalendar.calendar{
+  display:grid;
+  width:100%;
+  max-width:100%;
+  grid-template-columns:repeat(7,minmax(0,1fr));
+  column-gap:4px;
+  row-gap:5px;
+  margin:8px 0 10px;
+}
+#checkinCalendar .calendar-month{grid-column:1/-1}
+#checkinCalendar .cal-label{
+  width:auto;
+  min-width:0;
+  font-size:8px;
+  padding:0 0 2px;
+}
+#checkinCalendar .cal-day{
+  box-sizing:border-box;
+  width:100% !important;
+  max-width:none !important;
+  height:34px !important;
+  min-height:34px;
+  aspect-ratio:auto !important;
+  justify-self:stretch;
+  font-size:9px;
+}
+@media(max-width:600px){
+  #checkinCalendar .cal-day{
+    height:34px !important;
+    min-height:34px;
+  }
+}
