@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-15T10:53:13.756279+08:00",
+  "generated_at": "2026-12-15T11:05:27.840353+08:00",
   "period": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-15T10:53:13.756279+08:00",
+    "end": "2026-12-15T11:05:27.840353+08:00",
     "label": "14 Dec – 15 Dec 2026 SGT"
   },
   "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카 The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker",
   "items": [
+    {
+      "title": "Palworld: Side by Side Is Out Now",
+      "url": "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
+      "summary": "Pal Tamers! Today, we are excited to release Palworld v1.1: SIDE BY SIDE, our first major update since the full release of Palworld!",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Steam News",
+      "section": "games",
+      "category": "Steam announcements",
+      "published": "2026-12-15T03:04:24+00:00",
+      "published_ts": 1797303864.0,
+      "score": 2
+    },
     {
       "title": "Indonesian police dismantle two drug trafficking syndicates with suspected links to Malaysia",
       "url": "https://www.channelnewsasia.com/asia/indonesia-drug-syndicates-dismantled-east-java-east-kalimantan-6716501",
@@ -56,6 +68,18 @@
       "score": 3
     },
     {
+      "title": "Howard Lutnick Blames Scott Bessent Over Nvidia Chips to China: Report - NVIDIA (NASDAQ:NVDA) - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdl8tNy1VRnFsOXo1NFIzYndNeUNkdTZIOFlKclQ2a2ZQaXRsZGVuMzZIMWdIU1hHMzZqNUd3em9XQkhVM3pCdzRKUmE5OW1GM3FhRE1RcEtHWFBRSkxnMzNaUE1sVnFxMEJiRk9PQUFaZjRvSjR5OXFiRXVEMUN2NGNDbkFkUVFNUHE1anVsbFpBb2k3ZFd2cEJkQTJHTEhuR3dyRXk2Wk44UzBRVEJLQ2JiQk1Kb0xka2ZmVUFIbUtNaWNlOXl4Yw?oc=5",
+      "summary": "Howard Lutnick Blames Scott Bessent Over Nvidia Chips to China: Report - NVIDIA (NASDAQ:NVDA) Benzinga",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-15T01:54:21+00:00",
+      "published_ts": 1797299661.0,
+      "score": 2
+    },
+    {
       "title": "Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IcGF6WTAxR1hWODJJMnFHUHlWd09uZ3hvUGczTVBrTWh2amRaVlFJWTVyaVhoLTlVZVgtUFpBZlBicDJDdEM4eUxLOGpxUnlyWTEyd1o0Ykltc3RK?oc=5",
       "summary": "Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles 게임메카",
@@ -80,8 +104,8 @@
       "score": 3
     },
     {
-      "title": "Macquarie Technology signs Anthropic lease for $709.5 million data centre; shares jump",
-      "url": "https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441",
+      "title": "Australia's Macquarie Technology soars on $710 million Anthropic data centre lease",
+      "url": "https://www.channelnewsasia.com/business/australias-macquarie-technology-soars-710-million-anthropic-data-centre-lease-6716441",
       "summary": "Open the source for the full announcement or discussion.",
       "why": "Selected from your MorningAffairs sources. Open the original for full context.",
       "source": "CNA · Business",
@@ -140,18 +164,6 @@
       "score": 1
     },
     {
-      "title": "Dolphin Daily | NVDA's woes aren't over - will the tech rebound fizzle? - Longbridge",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81QktIS3o0US13bWxzQXpSR2tWTmJ4bEZtaXpCUXBPTHZMWHRTWVZMdGg1RWo5bmZrQWxvYkVsSzcxRWNhM2M4ZGo3bWlnUVNpWk8tTnlRU1MyR0k?oc=5",
-      "summary": "Dolphin Daily | NVDA's woes aren't over - will the tech rebound fizzle? Longbridge",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-15T00:59:51+00:00",
-      "published_ts": 1797296391.0,
-      "score": 0
-    },
-    {
       "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\"",
       "url": "https://store.steampowered.com/news/group/38509069/view/692028372031637954",
       "summary": "The Witcher 4 made an even bigger splash than was expected during The Game Awards 2026 . It was all but confirmed that the game would make an appearance during the show, but developer CD Projekt Red managed to keep a lid on Lady Gaga's big reveal as a new antagonist Aurelia Vanderhoff, who is fast becoming my new favorite character in the entire series.",
@@ -176,15 +188,15 @@
       "score": 2
     },
     {
-      "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa3ROS0lhV2JzSjZ4YlVSVGJvcnM5WWlITmdhQUVKTDdUeVYwYUhyX3JZdGdWZ1FNY01qYUxRVEVmZDEtcEZaQ2VIc1d0X1RqZUdOU2w2U1cwT0ZhWXRKUS1LZHRqbkJxbnMxLWNqazBxVWlwemR1MU9tM3picjRGY0dfYXVqSjhZV1hVT3k1MkxMa0p0QzR1Ny1qdUtHYUJYMFpPYncxZzNLeWVGT1hqcldyWlZ2aERSTnJyUTJXYzQ0Q21lbEV1ekhzTQ?oc=5",
+      "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEpwZzFNMzY1TXphTTNQVGlCY0taLUhjbmZ5dnFvU0JOUkV3U21qaEg0T2RGaFBZa0lxcVJHSElPUTAydmppZko5UDhkUThuU2phRzhlcDM1enlFbUYtSzgwMTB1OGxaWk9tU1o4N3ZxTjZkRDE4enFzVG10MV9OOVJnUldZZFRlYXQ2ZGJwZ0t3bmtCN3JNTk1tSjZhMENraEZiLXdNM0dLQQ?oc=5",
       "summary": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
       "why": "Selected from your MorningAffairs sources. Open the original for full context.",
       "source": "Google News · NVIDIA",
       "section": "finance",
       "category": "NVIDIA",
-      "published": "2026-12-15T00:04:00+00:00",
-      "published_ts": 1797293040.0,
+      "published": "2026-12-15T00:24:00+00:00",
+      "published_ts": 1797294240.0,
       "score": 1
     },
     {
@@ -236,18 +248,6 @@
       "score": 0
     },
     {
-      "title": "This indie arcade bar in Brooklyn is a queer gaming hub - Gay City News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aEpXOGlBZDNTTlJGZE1zZHRJUURGTTQ5SzdrUzZHNXJaQURxNXlWeVROTXBySXAxOGxNRW5KQTZHVFZtM0VhQ0xGUC1UclE5NkluY2ZkR3IyWTdpajJLcG8wTjlGTXdxZ0kxOUpyS2pmd2Jpb0E?oc=5",
-      "summary": "This indie arcade bar in Brooklyn is a queer gaming hub Gay City News",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Indie development",
-      "section": "games",
-      "category": "Indie development",
-      "published": "2026-12-14T22:50:25+00:00",
-      "published_ts": 1797288625.0,
-      "score": 3
-    },
-    {
       "title": "US signs trade deals with India, Vietnam on G20 summit sidelines",
       "url": "https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176",
       "summary": "During a meeting with Indian Prime Minister Narendra Modi, President Donald Trump called the pact \"one of the biggest\" trade deals and said it was worth about US$500 billion.",
@@ -270,18 +270,6 @@
       "published": "2026-12-14T22:44:02+00:00",
       "published_ts": 1797288242.0,
       "score": 1
-    },
-    {
-      "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
-      "url": "https://store.steampowered.com/news/group/9869/view/693154271938480445",
-      "summary": "Back in August, Xbox implemented its disc to digital program , which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature.",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Steam News",
-      "section": "games",
-      "category": "Steam announcements",
-      "published": "2026-12-14T22:41:20+00:00",
-      "published_ts": 1797288080.0,
-      "score": 2
     },
     {
       "title": "Why Nvidia Stock Will Be Nursing Its Scandal Hangover for a Long Time - Barron's",
@@ -428,18 +416,6 @@
       "score": 3
     },
     {
-      "title": "NVIDIA Corp Stock (NVDA) Closed Down by 3.07% on Dec 14: What Signal Does It Send? - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXlIV3NHbDUzMkswUmxhcVpMb1NEcE1ZcmRXdVk4Y2U4ZGt4QWVkaURXUzFhR01HUVRPTE9Vc0xiNkM0Ny1OYTI5cXB0R1RrZ2dYc1R2VENrWmppRTk5ZG9HdTRqa0FENFV3OG5zV3MtNVByZ1lvc1hOZktnczRyU2puQ2dtWldubWhv?oc=5",
-      "summary": "NVIDIA Corp Stock (NVDA) Closed Down by 3.07% on Dec 14: What Signal Does It Send? TradingKey",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T21:15:25+00:00",
-      "published_ts": 1797282925.0,
-      "score": 1
-    },
-    {
       "title": "Apple delays some AI smartwatch features over privacy concerns, Bloomberg News reports",
       "url": "https://www.channelnewsasia.com/business/apple-delays-some-ai-smartwatch-features-over-privacy-concerns-bloomberg-news-reports-6716076",
       "summary": "Open the source for the full announcement or discussion.",
@@ -584,15 +560,15 @@
       "score": 0
     },
     {
-      "title": "Nvidia: Indicator? Bargain? Falling Knife? - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Va3F3dUFqTV9OQ1luZDJ4cm1RTUQ0QzBlYkU0dXVWazR2cFFSdTJaYTlkX0xDb0JzR093?oc=5",
-      "summary": "Nvidia: Indicator? Bargain?",
+      "title": "Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDR3SExlTWRVbTJ3TU9IVm1faWFMRFFLYmc2d2I5bXU0dGt2ZHlVaE80c2dZb2E1WHdTVUkwZk5vZGM1Qk1rT3hCUzNNZS1namU2UThGM0VJTjZHcUlRSm9zSEZnMDdPa0h1a0V5VElUSGZJcHBCdjR1UkJQSE1SLQ?oc=5",
+      "summary": "Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA) Seeking Alpha",
       "why": "Selected from your MorningAffairs sources. Open the original for full context.",
       "source": "Google News · NVIDIA",
       "section": "finance",
       "category": "NVIDIA",
-      "published": "2026-12-14T18:59:00+00:00",
-      "published_ts": 1797274740.0,
+      "published": "2026-12-14T18:58:49+00:00",
+      "published_ts": 1797274729.0,
       "score": 1
     },
     {
@@ -666,6 +642,18 @@
       "published": "2026-12-14T18:13:02+00:00",
       "published_ts": 1797271982.0,
       "score": 0
+    },
+    {
+      "title": "Nvidia: Indicator? Bargain? Falling Knife? - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVNUNGUzV2lWb3o3R1F5SVJyZ0Q1S056akEybEtlOGNpcWtmbUhOLUp2WGx2RUluckVXWFMzMDdVZUsyaTc4SjFlcGNTTERadEw5UHFCd2NVdmd0ejNDRHd1TjdMY1MxbTRUSG5iMkZGQ0xmT0UxLVlValo1NTlsVjFkcVZwQQ?oc=5",
+      "summary": "Nvidia: Indicator? Bargain?",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T18:10:00+00:00",
+      "published_ts": 1797271800.0,
+      "score": 1
     },
     {
       "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now - Yahoo Finance",
@@ -788,6 +776,18 @@
       "score": 0
     },
     {
+      "title": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVW9VSlZPRUhSZTVaR1Y4UGU4SFBZSEpYWm9ncjNEc0ZpejNKeWFKcDQ2VnVRTVBCWGdPaDcyVGpTenNibHRwYmkwazlmTmpaZlpBV3VhY3ZHUER6ekdfeU4xQ08wUmVvTGRFUnNtTnhwdDRjWXJaQkMySEF4dHRrUDc0X2Fhc3dPRHE0?oc=5",
+      "summary": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T17:00:51+00:00",
+      "published_ts": 1797267651.0,
+      "score": 1
+    },
+    {
       "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
       "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
       "summary": "Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing down completely.",
@@ -809,6 +809,18 @@
       "category": "Business & economy",
       "published": "2026-12-14T16:26:19+00:00",
       "published_ts": 1797265579.0,
+      "score": 1
+    },
+    {
+      "title": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHlfOFBBYUZwV09hWk1EYUVmbXpUeVlfYUU1NEtjLUxGLXdsRDRxMDZpLTEzeDZ2cVNBZzJrWnVMRXpRT0JuVTVfTVFoeG51TlBocEh1bGJva1VMeXRTeU5hYVlhM1JBVUZSY2Z0TXVUVUVLYjE3RUoyV3BUWTVfQU5yZHBpSzZsNGlFU1ZQMTdzUHBDMTl6OFhQX3NZWTdLV2RCbFBsRzRwZFJfWUhka2Vvbk1TSm8tNFE4?oc=5",
+      "summary": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T16:20:14+00:00",
+      "published_ts": 1797265214.0,
       "score": 1
     },
     {
@@ -834,6 +846,18 @@
       "published": "2026-12-14T16:16:00+00:00",
       "published_ts": 1797264960.0,
       "score": 2
+    },
+    {
+      "title": "Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade) (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWtyN3BMR0RoM0hPUkozUGRXMDUyZk9aOVlIR1Y4NjIxWHhiVUZYOXB1Q0RBVFJwMDJSUlRQVFV1d3dHcUNzRGcxMko5RVdnejV5TTJpX2V0MkhubDNHa3ZxdVV5TUVUTC10ZUkwSGhTaWV4X2t3R1FXR3h6OXJPNmZqQ0dST28wSHM1OTJqT3c?oc=5",
+      "summary": "Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade) (NASDAQ:NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T16:10:54+00:00",
+      "published_ts": 1797264654.0,
+      "score": 1
     },
     {
       "title": "The world in 2027 - Chatham House",
@@ -956,16 +980,16 @@
       "score": 2
     },
     {
-      "title": "Ilham Aliyevs invitation to G20 Summit reflects Azerbaijans growing international standing – Opinion - Report.az",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLW5yeHA0NGlFczRQWkt1eUljRFlhYUtpQllkOVdUdEE2RWVOZ2RZdVkzRmFrRlhLeGF6SlMwWjdKendZUjZZUlRsMUFjd0E3bFB6VmxLWEs1UUR0dGZIWF9yM3E2aHE0QTU1NnBCcW9BVjBQNS1LaHRuRy04UG1JeHdaOVYxTEctaWg5T2dtZk94QU9fRVRxOHp6MHBhR1p3RkNYSW04Vjl3bldYUnZLZDB6SG0wb1paOUg2WVJaczNoV0xBaTJqekZTcWgtQmZZU05nNA?oc=5",
-      "summary": "Ilham Aliyevs invitation to G20 Summit reflects Azerbaijans growing international standing – Opinion Report.az",
+      "title": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZTE3LU5rbHdvYjN1MDZnV3BwcDZueGFqeklKUWZuZTRmMVlkU3BiTjRLZkZmMjRuYTg2RGk0Q0dCLTlEeUpOeHd3NDBWS3phZXhhZlhRWlotSlByQVRqWUlYLWFYaDB4cmRmVmJuSXp2NU5vMGZwVHhXSFRFUVM0djZaTWx1NTlLa1hVUEt4ZjUwcnFhd3E1ZXZ6U0Jkdw?oc=5",
+      "summary": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month.",
       "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Geopolitics",
-      "section": "world",
-      "category": "Geopolitics",
-      "published": "2026-12-14T14:12:04+00:00",
-      "published_ts": 1797257524.0,
-      "score": 2
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T14:25:36+00:00",
+      "published_ts": 1797258336.0,
+      "score": 1
     },
     {
       "title": "Obituary: Dr Jonathan Golub - University of Reading",
@@ -1256,18 +1280,6 @@
       "score": 3
     },
     {
-      "title": "The Zacks Analyst Blog Highlights NVIDIA - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXJ0T183SzNJWjNVUVl4OVFfazg0Mkt4cTFBUlJ4cWpYN3BjSDVhZm1QdlFkanBucmctd01LZ0RmRUlHaUVPLVYwQ1pwVzlQbGNwMHRGOHNPT1RHXzhJTldsbUhuWUVpTHBRNWZORnBKdHZOVkRZZzhHWERCNlNSbWJTN0xIYWlic0F4Vmp2Q0NEampjSlBSTV9wS094LW5JVkVn?oc=5",
-      "summary": "The Zacks Analyst Blog Highlights NVIDIA Yahoo Finance",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T09:58:00+00:00",
-      "published_ts": 1797242280.0,
-      "score": 1
-    },
-    {
       "title": "UK accuses Russia of cyberattack on energy sector",
       "url": "https://www.channelnewsasia.com/world/uk-accuses-russia-cyberattack-energy-sector-6714761",
       "summary": "Open the source for the full announcement or discussion.",
@@ -1520,18 +1532,6 @@
       "score": 2
     },
     {
-      "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXJxOFQxbFphTmZobmxSelpTYS1wQUFuZERJbkk2M0FlQzBKaUh6UG16ejVEMmZKbkExZThTZWJXbFdIeklheUdycWxLX2FDaGNOWWtreExIdEpLUTlYSV9oZW1wYjFrZklaVmdvTFBTZWlzaGZYdmExb3pKWF9aNV9mY2RFczdqaTJnRW1oSGZOall5aU9WamkxYw?oc=5",
-      "summary": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027 Yahoo Finance",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T06:26:00+00:00",
-      "published_ts": 1797229560.0,
-      "score": 0
-    },
-    {
       "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2pkSnBNY2x0M09xSEZieDRMdjFrcXBOME0zNjBWelhtWm9pZG5Iclk3VlIwTFdnbF9YWUNYODNMRUx2b210VHNzNnhzNFhCWGRTcmNaUEdqTGhlSzdoN0tHY2t3MUExSUY3dnJQTkgtNThKODF4RVE3Nmg1MjBTVWI2R3ZkeFJxVXlFOVJLYmlLM1NPTUs4b21weFZFYlFTVlRhNkQ5cnRjd9IBrwFBVV95cUxPSUpwM3lYWkpvVHJDZ29WanpQS29TTjkweDR6a00xcWUzRU5OMlJ4Tm5kck5YbXVNdGE5emdZVmZxZUpUeXI2MHhGZUgwVE1MWHBlaEZJVW1uQndmaU95bHhOandMZHdXaE9KLU4wWkI1bGJoWldPWjZFRWdjcDF3aVZYZ2F4MTE0LWx2S0d2Q2pHUzNDaUNHSk5kd2xCc0I5Y1VWel8zdVJESERhRG9N?oc=5",
       "summary": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates CNBC",
@@ -1688,18 +1688,6 @@
       "score": 2
     },
     {
-      "title": "High Gross Margin, Still a Loss: Anthropic and Nvidia Do Not Keep Profit the Same Way - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVoT0h1QVdZSUJ1Rjd5UHRzWTd2dGtMMlN4V0gwbFBPd3BwbnA2M3hMdmZ0d3ZMVklEcV9wb2k2RVhfcG93N0EwZjREZm1nODR0R0VxVWQ3QjZFd2FMLVlqdGR5QlZiZEUwUldKWjN5SEc0dnZBeGdQSDVTWW5EeFdFYmpSRW5zZ1lXYjlhemlpcDllc2szSmJ2VFJvQTctR3dxaUlfZVdLZF9Z?oc=5",
-      "summary": "High Gross Margin, Still a Loss: Anthropic and Nvidia Do Not Keep Profit the Same Way Moomoo",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T02:16:34+00:00",
-      "published_ts": 1797214594.0,
-      "score": 1
-    },
-    {
       "title": "Bangkok urges residents to work from home, drive less as air pollution worsens",
       "url": "https://www.channelnewsasia.com/asia/bangkok-air-quality-pollution-work-home-6713936",
       "summary": "PM2.5 concentrations exceeded Thailand's safety threshold in 11 Bangkok districts on Monday (Dec 14) morning.",
@@ -1778,8 +1766,8 @@
       "price": 123.62,
       "currency": "USD",
       "price_usd": 123.62,
-      "price_sgd": 160.7381,
-      "usd_sgd": 1.30026,
+      "price_sgd": 160.7678,
+      "usd_sgd": 1.3005,
       "change_pct": -3.07,
       "week_change_pct": -5.54,
       "sparkline": [
@@ -1810,8 +1798,8 @@
       "price": 210.15,
       "currency": "USD",
       "price_usd": 210.15,
-      "price_sgd": 273.2496,
-      "usd_sgd": 1.30026,
+      "price_sgd": 273.3001,
+      "usd_sgd": 1.3005,
       "change_pct": -9.4,
       "week_change_pct": -9.43,
       "sparkline": [
@@ -1839,13 +1827,13 @@
     },
     {
       "symbol": "D05.SI",
-      "price": 61.55,
+      "price": 61.46,
       "currency": "SGD",
-      "price_usd": 47.3367,
-      "price_sgd": 61.55,
-      "usd_sgd": 1.30026,
-      "change_pct": -1.38,
-      "week_change_pct": -6.03,
+      "price_usd": 47.2587,
+      "price_sgd": 61.46,
+      "usd_sgd": 1.3005,
+      "change_pct": -1.52,
+      "week_change_pct": -6.17,
       "sparkline": [
         67.7,
         66.94,
@@ -1866,18 +1854,18 @@
         64.84,
         62.12,
         62.41,
-        61.55
+        61.46
       ]
     },
     {
       "symbol": "O39.SI",
-      "price": 24.8,
+      "price": 24.79,
       "currency": "SGD",
-      "price_usd": 19.0731,
-      "price_sgd": 24.8,
-      "usd_sgd": 1.30026,
-      "change_pct": -0.8,
-      "week_change_pct": -5.85,
+      "price_usd": 19.0619,
+      "price_sgd": 24.79,
+      "usd_sgd": 1.3005,
+      "change_pct": -0.84,
+      "week_change_pct": -5.88,
       "sparkline": [
         27.68,
         27.4,
@@ -1898,7 +1886,7 @@
         26.05,
         24.8,
         25.0,
-        24.8
+        24.79
       ]
     }
   ],
