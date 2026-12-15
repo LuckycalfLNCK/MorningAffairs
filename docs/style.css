@@ -200,3 +200,10 @@ aside{max-width:168px}
   aspect-ratio:auto !important;
   justify-self:stretch !important;
 }
+
+/* Square calendar day cells while preserving the full-width seven-column grid */
+#checkinCalendar.calendar > .cal-day{
+  height:auto !important;
+  min-height:0 !important;
+  aspect-ratio:1 / 1 !important;
+}
