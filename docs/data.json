@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-15T10:47:28.402175+08:00",
+  "generated_at": "2026-12-15T10:49:30.302142+08:00",
   "period": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-15T10:47:28.402175+08:00",
+    "end": "2026-12-15T10:49:30.302142+08:00",
     "label": "14 Dec – 15 Dec 2026 SGT"
   },
   "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카 The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker",
   "items": [
+    {
+      "title": "Indonesian police dismantle two drug trafficking syndicates with suspected links to Malaysia",
+      "url": "https://www.channelnewsasia.com/asia/indonesia-drug-syndicates-dismantled-east-java-east-kalimantan-6716501",
+      "summary": "The syndicates allegedly made US$245.4 million in transactions and operated in East Java and East Kalimantan provinces, said Indonesia National Police chief Suyudi Ario Seto.",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "CNA · Asia",
+      "section": "world",
+      "category": "Asia",
+      "published": "2026-12-15T02:43:40+00:00",
+      "published_ts": 1797302620.0,
+      "score": 2
+    },
     {
       "title": "Bank of Japan set to hike rates to 31-year high, signal more to come",
       "url": "https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546",
@@ -224,6 +236,30 @@
       "score": 0
     },
     {
+      "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXVESGYyOEFSaG1jbzNIRzlXeFVUNzRmMEpzYVVQZkhJbTBVcnhQTlJPQXhKV3VDMDNubUxPdXRHVEhaOVFpWDd1TXh6WkhaaEI2Yll2ZDlGcnZhMXBIWE4yazhwMV9fX3QzZlgtekVXQ2ZkTTNINWNMbzhXOVhpUkNxNmN4RGsyYXZTckZqblU5QVkxUGR3N0dZMlI1UV9lQVJURi16alV6OEVrZWo1VF8xbk9BQQ?oc=5",
+      "summary": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers Nasdaq",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T23:04:00+00:00",
+      "published_ts": 1797289440.0,
+      "score": 1
+    },
+    {
+      "title": "This indie arcade bar in Brooklyn is a queer gaming hub - Gay City News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aEpXOGlBZDNTTlJGZE1zZHRJUURGTTQ5SzdrUzZHNXJaQURxNXlWeVROTXBySXAxOGxNRW5KQTZHVFZtM0VhQ0xGUC1UclE5NkluY2ZkR3IyWTdpajJLcG8wTjlGTXdxZ0kxOUpyS2pmd2Jpb0E?oc=5",
+      "summary": "This indie arcade bar in Brooklyn is a queer gaming hub Gay City News",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Indie development",
+      "section": "games",
+      "category": "Indie development",
+      "published": "2026-12-14T22:50:25+00:00",
+      "published_ts": 1797288625.0,
+      "score": 3
+    },
+    {
       "title": "US signs trade deals with India, Vietnam on G20 summit sidelines",
       "url": "https://www.channelnewsasia.com/world/us-india-vietnam-trade-deal-g20-summit-6716176",
       "summary": "During a meeting with Indian Prime Minister Narendra Modi, President Donald Trump called the pact \"one of the biggest\" trade deals and said it was worth about US$500 billion.",
@@ -234,18 +270,6 @@
       "published": "2026-12-14T22:50:00+00:00",
       "published_ts": 1797288600.0,
       "score": 2
-    },
-    {
-      "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ3NUQVBUUFBFaDdtM1lld3lILTd4MkFDdHNsNTBTektNYzVJWUFmRFJ0a3pvVzk5b0JDODlBTUxpbUVRNE1ZWEZreHRqZU9ncHFLT0xUUy11MHVrTE5QakI2em42eTVzXzhqaEsxRURQejlJdC13aWMyblJEWXFsbTU0azRhdk1JMFpETTJtQ3hBb3BwWkhqM0RoeGFUSnc5aWV4S1htQ3hDU2lpRENhUldueTY5V0ZCMHR0ejJYNUo2U1c2ZTI3bnBBdjUxdTFrenZ1TVhzRjJJc0hsbHhr?oc=5",
-      "summary": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers The Motley Fool",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T22:44:02+00:00",
-      "published_ts": 1797288242.0,
-      "score": 1
     },
     {
       "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
@@ -560,6 +584,18 @@
       "score": 0
     },
     {
+      "title": "Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbDR3SExlTWRVbTJ3TU9IVm1faWFMRFFLYmc2d2I5bXU0dGt2ZHlVaE80c2dZb2E1WHdTVUkwZk5vZGM1Qk1rT3hCUzNNZS1namU2UThGM0VJTjZHcUlRSm9zSEZnMDdPa0h1a0V5VElUSGZJcHBCdjR1UkJQSE1SLQ?oc=5",
+      "summary": "Nvidia's Discount Is Too Big To Last (NASDAQ:NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T18:58:49+00:00",
+      "published_ts": 1797274729.0,
+      "score": 1
+    },
+    {
       "title": "Trump Media shareholders approve fusion energy merger, sources say",
       "url": "https://www.channelnewsasia.com/business/trump-media-shareholders-approve-fusion-energy-merger-sources-say-6715866",
       "summary": "Open the source for the full announcement or discussion.",
@@ -632,6 +668,18 @@
       "score": 0
     },
     {
+      "title": "Nvidia: Indicator? Bargain? Falling Knife? - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVNUNGUzV2lWb3o3R1F5SVJyZ0Q1S056akEybEtlOGNpcWtmbUhOLUp2WGx2RUluckVXWFMzMDdVZUsyaTc4SjFlcGNTTERadEw5UHFCd2NVdmd0ejNDRHd1TjdMY1MxbTRUSG5iMkZGQ0xmT0UxLVlValo1NTlsVjFkcVZwQQ?oc=5",
+      "summary": "Nvidia: Indicator? Bargain?",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T18:10:00+00:00",
+      "published_ts": 1797271800.0,
+      "score": 1
+    },
+    {
       "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYWRJM1NSWUN6V01WNGdFanJabFdGUG0wb3A2Z1NiQmE3OG1XUTZfTkRXRUVhUjZnUHZ0MmJqeVdTTVRtd1AzdFpaOVZEWl9yY2Z0bHRVZVZqX2RHZHBMVXVlRnRjd2JfdUV3cm8xdE9CaWlTNTNYUzZzbG5JUWo0a2pqZmhxdXp6M2lmcGNzX3VUY1VDUHQ4?oc=5",
       "summary": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now Yahoo Finance",
@@ -653,6 +701,18 @@
       "category": "NVIDIA",
       "published": "2026-12-14T17:56:21+00:00",
       "published_ts": 1797270981.0,
+      "score": 1
+    },
+    {
+      "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXJOVzNYUnBwZDJlUnF3czFXcUVQQVRDTGwzZ3d4SU0zMHNtT2traUF4Q0RiQlY1TFZfcDdFS0NjOU00UEMxbElqRVRyN0NCZ1I2V1pyTXRlWXU3aV9iU2pwTXN2VFNjYV94c0wtSURzWUJUTFdyUkFCZlZST2M4amI0MHJNS1hMbFRYUTZjVVc2a1AxendnV1FsQmMwVU9uWWZqenRYUHplYmhEYUJrRy1URFNZenVGUWdBQkh6bU5xX2I1U1RCc0NPLUNYblpFcGZnT1lRYUFXWVVhd2tRTDBn?oc=5",
+      "summary": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now The Motley Fool",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T17:45:02+00:00",
+      "published_ts": 1797270302.0,
       "score": 1
     },
     {
@@ -738,6 +798,18 @@
       "published": "2026-12-14T17:03:56+00:00",
       "published_ts": 1797267836.0,
       "score": 0
+    },
+    {
+      "title": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVW9VSlZPRUhSZTVaR1Y4UGU4SFBZSEpYWm9ncjNEc0ZpejNKeWFKcDQ2VnVRTVBCWGdPaDcyVGpTenNibHRwYmkwazlmTmpaZlpBV3VhY3ZHUER6ekdfeU4xQ08wUmVvTGRFUnNtTnhwdDRjWXJaQkMySEF4dHRrUDc0X2Fhc3dPRHE0?oc=5",
+      "summary": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T17:00:51+00:00",
+      "published_ts": 1797267651.0,
+      "score": 1
     },
     {
       "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
@@ -1028,18 +1100,6 @@
       "score": 1
     },
     {
-      "title": "Nvidia vs. Anthropic: BofA Sees 40%+ Upside in One Stock, but Warns of Hurdles Ahead - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTE5YzU3VGphUnhfNGNBNjZJZk9fZWh6TmFIR3NjbEctRGtwbGlsNlRJT3FtclZiRzlPamJfZkRmNlc0WkQ4WmloTV9qSWkwcUQ5VGptRVZGbUQxMWk5UjNaTVI3YnU3ZjcxMFdzNERmTzJfWVZlMmVtWlMtQ2FITl8xWFdqZVZxUlJKRUlNWTYxbGJZam03dXNFSXl6TjRZRkRjSDBiVzFQR1QwU0E?oc=5",
-      "summary": "Nvidia vs. Anthropic: BofA Sees 40%+ Upside in One Stock, but Warns of Hurdles Ahead TipRanks",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T12:44:19+00:00",
-      "published_ts": 1797252259.0,
-      "score": 2
-    },
-    {
       "title": "New Israel government approves state inquiry into Oct 7 failures",
       "url": "https://www.channelnewsasia.com/world/israel-hamas-attack-oct-7-inquiry-eisenkot-netanyahu-6715096",
       "summary": "The unanimous approval comes after years of refusal to set up such a probe by former leader Benjamin Netanyahu.",
@@ -1328,18 +1388,6 @@
       "score": 2
     },
     {
-      "title": "Rocksteady’s Next Batman: Arkham Game Is Reportedly Targeting Late 2028 (with Possible Slip to 2029) on Unreal Engine 5, With Roger Craig Smith as Batman - Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFBwZ092UUdGWG1nQUVZeUFta19lbkFPdWNPZklVbHE0U3dTTjVyRnVVbklfclJpam5jYUZqTXlFSHBwd1ZZMHZGcmhLd2dBR0d5ZlFOTWJndEg4b0xaaEVyVHlaZWt0elNkbkN0dHdPdDcxcHZiR3dUdWtJSG1VbWVWQm9xbXpFdzRsMzNR0gGTAUFVX3lxTE5TdGt0aFNaUC1xRk1ablpPQkN1UExhVlZOR1k1dkNXVnI3WTNfMFFocVZqWVlSaWt1ejdVaTluUmN0Q3ZpU0l2MkNSaVg2b011X0s3QmN5VWc3WVBtTGJPTDh2T0tEWEthTXRRSWstZjlYOGpLU2NSOVY3Rll4VjA2YWM5YVVLU0sydXk2U0tBSU5YQQ?oc=5",
-      "summary": "Rocksteady’s Next Batman: Arkham Game Is Reportedly Targeting Late 2028 (with Possible Slip to 2029) on Unreal Engine 5, With Roger Craig Smith as Batman Wccftech",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Game engines",
-      "section": "games",
-      "category": "Engines & tools",
-      "published": "2026-12-14T08:00:00+00:00",
-      "published_ts": 1797235200.0,
-      "score": 3
-    },
-    {
       "title": "Malaysian singers Hael Husaini and Dayang Nurfaizah confirm marriage after months of speculation",
       "url": "https://www.channelnewsasia.com/lifestyle/entertainment/hael-husaini-dayang-nurfaizah-marriage-wedding-2026-6714566",
       "summary": "They tied the knot on Jun 12 but only made their marriage public on Dec 13.",
@@ -1520,6 +1568,18 @@
       "score": 2
     },
     {
+      "title": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVhWaGxPclhlUkI1M0QyNVdXYlVQRFZ0YmVtVGREajF1NVhOZU1YTFlESF8tc3UyTGpseWtlSjJBQ3dJMmExMWRrRzI1aDJkaHJKUkZ6cC1QOTVTaHdkS1dkZXdjY0FrandhY0p1eGlJenVWLThrbDZEdW1TS2JmTHUzX2xwdXplNXhqWXA1enR4cWh2T3hXN2RJUVR3SDBYazM1a2F5SnY4NFExZXBDY2pmeXpjUk5YZXl3ZmhPanNuUEM3NWxNVV9naUxXbnJvV1h6dXNuemVhTjRnZkJUYWxPMNIB6AFBVV95cUxPbFNwWnZEX09NQ2xkTEJ3bVpVTENycGFtSjFfMVNLVldzSzExeWJic3lkVUZHb1gwVjRVRWR0S0RNcnBfalN6UjB1dHduRm16cUNOV0F0MU1QUU9CVm9BNEhnRHdvMEdIUVI3QU8zbWxfU2EtcG44cVA4TVV1NzdqVFpYRTJfVm1QaE1rOHgwYmFud3MzWTZEMDdDNlZ2UHlBY0Q5LTBJOGFPTFJ3SkRZb1dkZTI5cjZOelZ6cnJ4MmlBZkdxaHp5UTRXV2lNVWI3VXByWWwzSF9LYUhURlk2ekkyTjVzM1B2?oc=5",
+      "summary": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' The Times of India",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Geopolitics",
+      "section": "world",
+      "category": "Geopolitics",
+      "published": "2026-12-14T04:31:01+00:00",
+      "published_ts": 1797222661.0,
+      "score": 2
+    },
+    {
       "title": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
       "url": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
       "summary": "When the authorities seized the stash but could not move it due to its sheer volume, Chua Wee Ming hatched a plot to retrieve the vapes – only for his accomplices to be caught by officers guarding the warehouse.",
@@ -1682,8 +1742,8 @@
       "price": 123.62,
       "currency": "USD",
       "price_usd": 123.62,
-      "price_sgd": 160.732,
-      "usd_sgd": 1.30021,
+      "price_sgd": 160.7307,
+      "usd_sgd": 1.3002,
       "change_pct": -3.07,
       "week_change_pct": -5.54,
       "sparkline": [
@@ -1711,13 +1771,13 @@
     },
     {
       "symbol": "D05.SI",
-      "price": 61.52,
+      "price": 61.62,
       "currency": "SGD",
-      "price_usd": 47.3154,
-      "price_sgd": 61.52,
-      "usd_sgd": 1.30021,
-      "change_pct": -1.43,
-      "week_change_pct": -6.08,
+      "price_usd": 47.3927,
+      "price_sgd": 61.62,
+      "usd_sgd": 1.3002,
+      "change_pct": -1.27,
+      "week_change_pct": -5.92,
       "sparkline": [
         67.7,
         66.94,
@@ -1738,7 +1798,7 @@
         64.84,
         62.12,
         62.41,
-        61.52
+        61.62
       ]
     }
   ],
