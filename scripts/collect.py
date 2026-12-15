@@ -21,7 +21,7 @@ SESSION.headers.update(HEADERS)
 
 def clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return re.sub(r"\\s+", " ", html.unescape(value)).strip()
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
 def entry_date(entry):
     for key in ("published_parsed", "updated_parsed", "created_parsed"):
@@ -37,7 +37,7 @@ def summary(value):
     text = clean(value)
     if not text:
         return "Open the source for the full announcement or discussion."
-    bits = re.split(r"(?<=[.!?])\\s+", text)
+    bits = re.split(r"(?<=[.!?])\s+", text)
     result = " ".join(bits[:2])
     return result[:440] + ("…" if len(result) > 440 else "")
 
