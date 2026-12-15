@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:20:35.807081+08:00",
+  "generated_at": "2026-12-15T10:24:21.770259+08:00",
   "period": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-15T10:20:35.807081+08:00",
+    "end": "2026-12-15T10:24:21.770259+08:00",
     "label": "14 Dec – 15 Dec 2026 SGT"
   },
   "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카 The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker",
@@ -210,30 +210,6 @@
       "published": "2026-12-14T23:04:00+00:00",
       "published_ts": 1797289440.0,
       "score": 1
-    },
-    {
-      "title": "This indie arcade bar in Brooklyn is a queer gaming hub - Gay City News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aEpXOGlBZDNTTlJGZE1zZHRJUURGTTQ5SzdrUzZHNXJaQURxNXlWeVROTXBySXAxOGxNRW5KQTZHVFZtM0VhQ0xGUC1UclE5NkluY2ZkR3IyWTdpajJLcG8wTjlGTXdxZ0kxOUpyS2pmd2Jpb0E?oc=5",
-      "summary": "This indie arcade bar in Brooklyn is a queer gaming hub Gay City News",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Indie development",
-      "section": "games",
-      "category": "Indie development",
-      "published": "2026-12-14T22:50:25+00:00",
-      "published_ts": 1797288625.0,
-      "score": 3
-    },
-    {
-      "title": "Google, Unity move to turn African gamers into global game creators - PM News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGlLM21mRFBBeGZQQWw0Zjk1bnZPTnlZTklmSGZyb3FOdzFGWlVIQURuS0IzZVhDSERJeGQ4U19KLUZiWTRES1NoNndyWXVTNkhwLXVLdktyRU1sem5OZWVHMm85QU5SWmVQb1pZM1lCR2hxVXRqcURhUWlDTDVGSlMzMGJ5TDlVcHVKUTJ4NlhyNm5YRDlKRGZBUXNta202V0JPOGZXTQ?oc=5",
-      "summary": "Google, Unity move to turn African gamers into global game creators PM News Nigeria",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Game engines",
-      "section": "games",
-      "category": "Engines & tools",
-      "published": "2026-12-14T22:50:10+00:00",
-      "published_ts": 1797288610.0,
-      "score": 3
     },
     {
       "title": "US signs trade deals with India, Vietnam on G20 summit sidelines",
@@ -776,6 +752,18 @@
       "score": 0
     },
     {
+      "title": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVW9VSlZPRUhSZTVaR1Y4UGU4SFBZSEpYWm9ncjNEc0ZpejNKeWFKcDQ2VnVRTVBCWGdPaDcyVGpTenNibHRwYmkwazlmTmpaZlpBV3VhY3ZHUER6ekdfeU4xQ08wUmVvTGRFUnNtTnhwdDRjWXJaQkMySEF4dHRrUDc0X2Fhc3dPRHE0?oc=5",
+      "summary": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) Seeking Alpha",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T17:00:51+00:00",
+      "published_ts": 1797267651.0,
+      "score": 1
+    },
+    {
       "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
       "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
       "summary": "Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing down completely.",
@@ -1076,18 +1064,6 @@
       "score": 1
     },
     {
-      "title": "NVIDIA Stock Is Gaining Monday: What's Going On? - NVIDIA (NASDAQ:NVDA) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1BBWnRkQ3J2NmhocXhBVFpkMmlydVBZSDNTNThkY1ZLLUZZVE5YR1ZpQWVIUnd2VGJaRGhoN0VHZ0doU2hvQVJ2RGZFRkVtMHNFdVFsNHNXVWExbnduMHVJQVQ3TW5ncGNwTGVTalQ5SHFNN3hRNFpmZkdVbjNMX2NhYVpZLXNIRjRKZk5BWFZ5dWlIaUswOUJpUGl1QjFmdm03Z1p2MkgyeXhNaFBnUDRQajFmdVNqZnFnMEdrOVY?oc=5",
-      "summary": "NVIDIA Stock Is Gaining Monday: What's Going On? - NVIDIA (NASDAQ:NVDA) Benzinga",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T12:38:32+00:00",
-      "published_ts": 1797251912.0,
-      "score": 1
-    },
-    {
       "title": "New Israel government approves state inquiry into Oct 7 failures",
       "url": "https://www.channelnewsasia.com/world/israel-hamas-attack-oct-7-inquiry-eisenkot-netanyahu-6715096",
       "summary": "The unanimous approval comes after years of refusal to set up such a probe by former leader Benjamin Netanyahu.",
@@ -1146,6 +1122,18 @@
       "published": "2026-12-14T11:41:02+00:00",
       "published_ts": 1797248462.0,
       "score": 1
+    },
+    {
+      "title": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 - TwistedVoxel",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoUENyYTFqeHBCc1JPb2VTbEJQLXltcmdycG9IUzdja2VJMEQ4NUE2SEMxLVFRQlpaTWFGSlM1b0tzWl9qLUJnSXJBOU1nTkQwNGlMVXFFTWRzZmJCMXM5dHh4aW9HeHN5aGNPcVg1V3ZneWc3cFVYOFNMRGdQZw?oc=5",
+      "summary": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 TwistedVoxel",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Game engines",
+      "section": "games",
+      "category": "Engines & tools",
+      "published": "2026-12-14T11:11:43+00:00",
+      "published_ts": 1797246703.0,
+      "score": 3
     },
     {
       "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
@@ -1592,18 +1580,6 @@
       "score": 2
     },
     {
-      "title": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVhWaGxPclhlUkI1M0QyNVdXYlVQRFZ0YmVtVGREajF1NVhOZU1YTFlESF8tc3UyTGpseWtlSjJBQ3dJMmExMWRrRzI1aDJkaHJKUkZ6cC1QOTVTaHdkS1dkZXdjY0FrandhY0p1eGlJenVWLThrbDZEdW1TS2JmTHUzX2xwdXplNXhqWXA1enR4cWh2T3hXN2RJUVR3SDBYazM1a2F5SnY4NFExZXBDY2pmeXpjUk5YZXl3ZmhPanNuUEM3NWxNVV9naUxXbnJvV1h6dXNuemVhTjRnZkJUYWxPMNIB6AFBVV95cUxPbFNwWnZEX09NQ2xkTEJ3bVpVTENycGFtSjFfMVNLVldzSzExeWJic3lkVUZHb1gwVjRVRWR0S0RNcnBfalN6UjB1dHduRm16cUNOV0F0MU1QUU9CVm9BNEhnRHdvMEdIUVI3QU8zbWxfU2EtcG44cVA4TVV1NzdqVFpYRTJfVm1QaE1rOHgwYmFud3MzWTZEMDdDNlZ2UHlBY0Q5LTBJOGFPTFJ3SkRZb1dkZTI5cjZOelZ6cnJ4MmlBZkdxaHp5UTRXV2lNVWI3VXByWWwzSF9LYUhURlk2ekkyTjVzM1B2?oc=5",
-      "summary": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' The Times of India",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Geopolitics",
-      "section": "world",
-      "category": "Geopolitics",
-      "published": "2026-12-14T04:31:01+00:00",
-      "published_ts": 1797222661.0,
-      "score": 2
-    },
-    {
       "title": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
       "url": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
       "summary": "When the authorities seized the stash but could not move it due to its sheer volume, Chua Wee Ming hatched a plot to retrieve the vapes – only for his accomplices to be caught by officers guarding the warehouse.",
@@ -1794,13 +1770,13 @@
     },
     {
       "symbol": "D05.SI",
-      "price": 61.63,
+      "price": 61.62,
       "currency": "SGD",
-      "price_usd": 47.415,
-      "price_sgd": 61.63,
+      "price_usd": 47.4073,
+      "price_sgd": 61.62,
       "usd_sgd": 1.2998,
-      "change_pct": -1.25,
-      "week_change_pct": -5.91,
+      "change_pct": -1.27,
+      "week_change_pct": -5.92,
       "sparkline": [
         67.7,
         66.94,
@@ -1821,7 +1797,7 @@
         64.84,
         62.12,
         62.41,
-        61.63
+        61.62
       ]
     }
   ],
