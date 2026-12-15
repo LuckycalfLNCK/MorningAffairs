@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:24:21.770259+08:00",
+  "generated_at": "2026-12-15T10:28:12.481580+08:00",
   "period": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-15T10:24:21.770259+08:00",
+    "end": "2026-12-15T10:28:12.481580+08:00",
     "label": "14 Dec – 15 Dec 2026 SGT"
   },
   "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카 The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker",
@@ -200,16 +200,16 @@
       "score": 0
     },
     {
-      "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXVESGYyOEFSaG1jbzNIRzlXeFVUNzRmMEpzYVVQZkhJbTBVcnhQTlJPQXhKV3VDMDNubUxPdXRHVEhaOVFpWDd1TXh6WkhaaEI2Yll2ZDlGcnZhMXBIWE4yazhwMV9fX3QzZlgtekVXQ2ZkTTNINWNMbzhXOVhpUkNxNmN4RGsyYXZTckZqblU5QVkxUGR3N0dZMlI1UV9lQVJURi16alV6OEVrZWo1VF8xbk9BQQ?oc=5",
-      "summary": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers Nasdaq",
+      "title": "This indie arcade bar in Brooklyn is a queer gaming hub - Gay City News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1aEpXOGlBZDNTTlJGZE1zZHRJUURGTTQ5SzdrUzZHNXJaQURxNXlWeVROTXBySXAxOGxNRW5KQTZHVFZtM0VhQ0xGUC1UclE5NkluY2ZkR3IyWTdpajJLcG8wTjlGTXdxZ0kxOUpyS2pmd2Jpb0E?oc=5",
+      "summary": "This indie arcade bar in Brooklyn is a queer gaming hub Gay City News",
       "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T23:04:00+00:00",
-      "published_ts": 1797289440.0,
-      "score": 1
+      "source": "Google News · Indie development",
+      "section": "games",
+      "category": "Indie development",
+      "published": "2026-12-14T22:50:25+00:00",
+      "published_ts": 1797288625.0,
+      "score": 3
     },
     {
       "title": "US signs trade deals with India, Vietnam on G20 summit sidelines",
@@ -222,6 +222,18 @@
       "published": "2026-12-14T22:50:00+00:00",
       "published_ts": 1797288600.0,
       "score": 2
+    },
+    {
+      "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ3NUQVBUUFBFaDdtM1lld3lILTd4MkFDdHNsNTBTektNYzVJWUFmRFJ0a3pvVzk5b0JDODlBTUxpbUVRNE1ZWEZreHRqZU9ncHFLT0xUUy11MHVrTE5QakI2em42eTVzXzhqaEsxRURQejlJdC13aWMyblJEWXFsbTU0azRhdk1JMFpETTJtQ3hBb3BwWkhqM0RoeGFUSnc5aWV4S1htQ3hDU2lpRENhUldueTY5V0ZCMHR0ejJYNUo2U1c2ZTI3bnBBdjUxdTFrenZ1TVhzRjJJc0hsbHhr?oc=5",
+      "summary": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers The Motley Fool",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T22:44:02+00:00",
+      "published_ts": 1797288242.0,
+      "score": 1
     },
     {
       "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
@@ -1124,18 +1136,6 @@
       "score": 1
     },
     {
-      "title": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 - TwistedVoxel",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoUENyYTFqeHBCc1JPb2VTbEJQLXltcmdycG9IUzdja2VJMEQ4NUE2SEMxLVFRQlpaTWFGSlM1b0tzWl9qLUJnSXJBOU1nTkQwNGlMVXFFTWRzZmJCMXM5dHh4aW9HeHN5aGNPcVg1V3ZneWc3cFVYOFNMRGdQZw?oc=5",
-      "summary": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 TwistedVoxel",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Game engines",
-      "section": "games",
-      "category": "Engines & tools",
-      "published": "2026-12-14T11:11:43+00:00",
-      "published_ts": 1797246703.0,
-      "score": 3
-    },
-    {
       "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
       "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
       "summary": "Open the source for the full announcement or discussion.",
@@ -1218,6 +1218,18 @@
       "published": "2026-12-14T10:34:00+00:00",
       "published_ts": 1797244440.0,
       "score": 2
+    },
+    {
+      "title": "WATCH: xQc tried to build a Snowboarding game solely relying on AI Swarms then ended up deleting it after - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbUdoQWZrcnYzQUhHVzV1WENlem9rX0R4cmhYUjNGYTNybkpmWXppN1JGZE5tSExYenBGaVNpRUdRbnBDQjdESzNDRnRUTEVfd3ZPMU9FN0V2QWQyNmMtaGxxTGZmT2Q0bzNwNGx3NEJ5UWZibG5WemhxZGRWTEV6SXNhMXhZbW1oZmV1em5VNWtFelcxMnRobm5GRXlneGt3S0VxbXRBakotZmZXdnlPc2U3NGNpVGZlUlNhSGJHQXJkOVF2cW1CbTNUM2pQUmlSekJ2N2dsLWRfQW5PbmUza2tOUGZNUnZGcU10Z2N4U0R6MUhVbGs1eW1KUG1PNEN0UEdaemNiemFGMERNTWpWcUk5cG9Zclh0Q0xUV2twcEhEY2x10gGqAkFVX3lxTE1yT0MyZ2p5cng1OGZiY1c0cWZIMTA3YzRxVW5lQTNOQjRQakJPMXNrUzMxZzVENDNlZHV3X3BLVTBoT1JZeXNFUXBmeXd2cjUzdm1xeEIxN0dXZGVMVFhrTDFQMGQ4WTlVSUs0VDViSWI1MVpib0gtSVdLMW5vNlpVRGt4RHotbUJ0dThlQkZrNnBGTzE3cHhmY3RUWXdELTJKdlB0WG1pOWxDLU4wa182anlnbTQ2YnBSekxyZ1dkMEM3RGxiYjBTSWl5TlU0a1liZTZSLTNQdk8zeEwtRWZnRG5nY1ZEY0hqX0RuTURxdlctaUExbmhVVVc5dFJHa1dmLUhsbWRUX1poVHQtdFB6U0xKMVlDc251OTJVbjdVVUt2aWpzMVpjZmc?oc=5",
+      "summary": "WATCH: xQc tried to build a Snowboarding game solely relying on AI Swarms then ended up deleting it after The Economic Times",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Game engines",
+      "section": "games",
+      "category": "Engines & tools",
+      "published": "2026-12-14T10:14:59+00:00",
+      "published_ts": 1797243299.0,
+      "score": 3
     },
     {
       "title": "CNA Explains: What's behind the recent wave of cyberattacks?",
@@ -1580,6 +1592,18 @@
       "score": 2
     },
     {
+      "title": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVhWaGxPclhlUkI1M0QyNVdXYlVQRFZ0YmVtVGREajF1NVhOZU1YTFlESF8tc3UyTGpseWtlSjJBQ3dJMmExMWRrRzI1aDJkaHJKUkZ6cC1QOTVTaHdkS1dkZXdjY0FrandhY0p1eGlJenVWLThrbDZEdW1TS2JmTHUzX2xwdXplNXhqWXA1enR4cWh2T3hXN2RJUVR3SDBYazM1a2F5SnY4NFExZXBDY2pmeXpjUk5YZXl3ZmhPanNuUEM3NWxNVV9naUxXbnJvV1h6dXNuemVhTjRnZkJUYWxPMNIB6AFBVV95cUxPbFNwWnZEX09NQ2xkTEJ3bVpVTENycGFtSjFfMVNLVldzSzExeWJic3lkVUZHb1gwVjRVRWR0S0RNcnBfalN6UjB1dHduRm16cUNOV0F0MU1QUU9CVm9BNEhnRHdvMEdIUVI3QU8zbWxfU2EtcG44cVA4TVV1NzdqVFpYRTJfVm1QaE1rOHgwYmFud3MzWTZEMDdDNlZ2UHlBY0Q5LTBJOGFPTFJ3SkRZb1dkZTI5cjZOelZ6cnJ4MmlBZkdxaHp5UTRXV2lNVWI3VXByWWwzSF9LYUhURlk2ekkyTjVzM1B2?oc=5",
+      "summary": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' The Times of India",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Geopolitics",
+      "section": "world",
+      "category": "Geopolitics",
+      "published": "2026-12-14T04:31:01+00:00",
+      "published_ts": 1797222661.0,
+      "score": 2
+    },
+    {
       "title": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
       "url": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
       "summary": "When the authorities seized the stash but could not move it due to its sheer volume, Chua Wee Ming hatched a plot to retrieve the vapes – only for his accomplices to be caught by officers guarding the warehouse.",
@@ -1742,8 +1766,8 @@
       "price": 127.53,
       "currency": "USD",
       "price_usd": 127.53,
-      "price_sgd": 165.7635,
-      "usd_sgd": 1.2998,
+      "price_sgd": 165.7648,
+      "usd_sgd": 1.29981,
       "change_pct": 1.56,
       "week_change_pct": -8.13,
       "sparkline": [
@@ -1770,13 +1794,13 @@
     },
     {
       "symbol": "D05.SI",
-      "price": 61.62,
+      "price": 61.59,
       "currency": "SGD",
-      "price_usd": 47.4073,
-      "price_sgd": 61.62,
-      "usd_sgd": 1.2998,
-      "change_pct": -1.27,
-      "week_change_pct": -5.92,
+      "price_usd": 47.3838,
+      "price_sgd": 61.59,
+      "usd_sgd": 1.29981,
+      "change_pct": -1.31,
+      "week_change_pct": -5.97,
       "sparkline": [
         67.7,
         66.94,
@@ -1797,7 +1821,7 @@
         64.84,
         62.12,
         62.41,
-        61.62
+        61.59
       ]
     }
   ],
