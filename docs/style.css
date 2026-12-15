@@ -207,3 +207,21 @@ aside{max-width:168px}
   min-height:0 !important;
   aspect-ratio:1 / 1 !important;
 }
+
+/* Square cells: stop CSS Grid from stretching calendar rows vertically. */
+#checkinCalendar.calendar{
+  align-content:start !important;
+  align-items:start !important;
+  grid-auto-rows:min-content !important;
+}
+#checkinCalendar.calendar > .cal-day{
+  width:100% !important;
+  height:auto !important;
+  min-height:0 !important;
+  max-height:none !important;
+  aspect-ratio:1 / 1 !important;
+  align-self:start !important;
+  justify-self:stretch !important;
+  padding:0 !important;
+  line-height:1 !important;
+}
