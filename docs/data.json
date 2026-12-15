@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:08:16.343226+08:00",
+  "generated_at": "2026-12-15T10:12:16.651979+08:00",
   "period": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-15T10:08:16.343226+08:00",
+    "end": "2026-12-15T10:12:16.651979+08:00",
     "label": "14 Dec – 15 Dec 2026 SGT"
   },
   "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카 The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker",
@@ -150,6 +150,18 @@
       "published": "2026-12-15T00:04:00+00:00",
       "published_ts": 1797293040.0,
       "score": 1
+    },
+    {
+      "title": "[The Serena Villa Files] Full Version Out Now! 🎉",
+      "url": "https://store.steampowered.com/news/app/4893850/view/685272972590581422",
+      "summary": "Hello, this is the The Serena Villa Files dev team! 🔎 At last, the full version of The Serena Villa Files is officially launched!",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Steam News",
+      "section": "games",
+      "category": "Steam announcements",
+      "published": "2026-12-15T00:00:34+00:00",
+      "published_ts": 1797292834.0,
+      "score": 2
     },
     {
       "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
@@ -380,18 +392,6 @@
       "score": 2
     },
     {
-      "title": "Patch 1.7.1.5 is live!",
-      "url": "https://store.steampowered.com/news/app/2186680/view/735938557586179866",
-      "summary": "This patch expands the finale of the Processional of the Damned DLC, providing multiple new choices and endings for Iconoclast and Heretical paths, and fixing a number of critical issues reported by the players. The update is now deployed on PC, with console players receiving it in the nearest few days.",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Steam News",
-      "section": "games",
-      "category": "Steam announcements",
-      "published": "2026-12-14T21:33:39+00:00",
-      "published_ts": 1797284019.0,
-      "score": 3
-    },
-    {
       "title": "2002 GDC Choice Awards - GameDev.net",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SSzZBZmlZRGtmLWpPek5tMGhOSkkzdVczWlhvQVliUlBRRFl5TVJRMmFPc0NQUHg3RjFVdm1CU0F1Rzd3eHIxd202Y2stQ3ZxdXYzWG9zMUFPZFV0OVFJcXNwTQ?oc=5",
       "summary": "2002 GDC Choice Awards GameDev.net",
@@ -536,9 +536,9 @@
       "score": 1
     },
     {
-      "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
+      "title": "Teen accused of killing Chinese chef Jacky Liang in New York to be tried in adult court",
       "url": "https://www.channelnewsasia.com/world/jacky-liang-murder-acccused-plead-not-guilty-new-york-6715886",
-      "summary": "The teenager pleaded not guilty to the killing of Liang Jie Cai in a Brooklyn state court.",
+      "summary": "The teenager pleaded not guilty to the killing of Jacky Liang Jie Cai in a Brooklyn state court.",
       "why": "Selected from your MorningAffairs sources. Open the original for full context.",
       "source": "CNA · World",
       "section": "world",
@@ -992,6 +992,18 @@
       "score": 0
     },
     {
+      "title": "Could Nvidia be the world’s most rewarding growth stock for 2027? - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU9mVTB6X0FBM3pQOFlNajBaZ015ano5bUJ6MmJkVlRZWGNCd2k0MndSQXIxTzdnamcxU29xbUtLSVBiSElJZ2dwdmZvS1dlcmJjYUhFMzBlWVdqdldLMVA0SzZDVWQzc0pMNDNQU1MzZTNma191SElBYVRvaW5mbGxZWWZyOEVGbmc?oc=5",
+      "summary": "Could Nvidia be the world’s most rewarding growth stock for 2027? Yahoo Finance UK",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "published": "2026-12-14T14:00:02+00:00",
+      "published_ts": 1797256802.0,
+      "score": 2
+    },
+    {
       "title": "Russian army confirms truce over holidays",
       "url": "https://www.channelnewsasia.com/world/russian-army-confirms-truce-over-holidays-6715281",
       "summary": "Russia's defence ministry said artillery fire, missile strikes, air strikes and long-range high-precision weapons use would be completely halted during the periods.",
@@ -1064,18 +1076,6 @@
       "score": 1
     },
     {
-      "title": "NVIDIA Stock Is Gaining Monday: What's Going On? - NVIDIA (NASDAQ:NVDA) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1BBWnRkQ3J2NmhocXhBVFpkMmlydVBZSDNTNThkY1ZLLUZZVE5YR1ZpQWVIUnd2VGJaRGhoN0VHZ0doU2hvQVJ2RGZFRkVtMHNFdVFsNHNXVWExbnduMHVJQVQ3TW5ncGNwTGVTalQ5SHFNN3hRNFpmZkdVbjNMX2NhYVpZLXNIRjRKZk5BWFZ5dWlIaUswOUJpUGl1QjFmdm03Z1p2MkgyeXhNaFBnUDRQajFmdVNqZnFnMEdrOVY?oc=5",
-      "summary": "NVIDIA Stock Is Gaining Monday: What's Going On? - NVIDIA (NASDAQ:NVDA) Benzinga",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T12:38:32+00:00",
-      "published_ts": 1797251912.0,
-      "score": 1
-    },
-    {
       "title": "New Israel government approves state inquiry into Oct 7 failures",
       "url": "https://www.channelnewsasia.com/world/israel-hamas-attack-oct-7-inquiry-eisenkot-netanyahu-6715096",
       "summary": "The unanimous approval comes after years of refusal to set up such a probe by former leader Benjamin Netanyahu.",
@@ -1134,18 +1134,6 @@
       "published": "2026-12-14T11:41:02+00:00",
       "published_ts": 1797248462.0,
       "score": 1
-    },
-    {
-      "title": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 - TwistedVoxel",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoUENyYTFqeHBCc1JPb2VTbEJQLXltcmdycG9IUzdja2VJMEQ4NUE2SEMxLVFRQlpaTWFGSlM1b0tzWl9qLUJnSXJBOU1nTkQwNGlMVXFFTWRzZmJCMXM5dHh4aW9HeHN5aGNPcVg1V3ZneWc3cFVYOFNMRGdQZw?oc=5",
-      "summary": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 TwistedVoxel",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Game engines",
-      "section": "games",
-      "category": "Engines & tools",
-      "published": "2026-12-14T11:11:43+00:00",
-      "published_ts": 1797246703.0,
-      "score": 3
     },
     {
       "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
@@ -1230,18 +1218,6 @@
       "published": "2026-12-14T10:34:00+00:00",
       "published_ts": 1797244440.0,
       "score": 2
-    },
-    {
-      "title": "WATCH: xQc tried to build a Snowboarding game solely relying on AI Swarms then ended up deleting it after - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNbUdoQWZrcnYzQUhHVzV1WENlem9rX0R4cmhYUjNGYTNybkpmWXppN1JGZE5tSExYenBGaVNpRUdRbnBDQjdESzNDRnRUTEVfd3ZPMU9FN0V2QWQyNmMtaGxxTGZmT2Q0bzNwNGx3NEJ5UWZibG5WemhxZGRWTEV6SXNhMXhZbW1oZmV1em5VNWtFelcxMnRobm5GRXlneGt3S0VxbXRBakotZmZXdnlPc2U3NGNpVGZlUlNhSGJHQXJkOVF2cW1CbTNUM2pQUmlSekJ2N2dsLWRfQW5PbmUza2tOUGZNUnZGcU10Z2N4U0R6MUhVbGs1eW1KUG1PNEN0UEdaemNiemFGMERNTWpWcUk5cG9Zclh0Q0xUV2twcEhEY2x10gGqAkFVX3lxTE1yT0MyZ2p5cng1OGZiY1c0cWZIMTA3YzRxVW5lQTNOQjRQakJPMXNrUzMxZzVENDNlZHV3X3BLVTBoT1JZeXNFUXBmeXd2cjUzdm1xeEIxN0dXZGVMVFhrTDFQMGQ4WTlVSUs0VDViSWI1MVpib0gtSVdLMW5vNlpVRGt4RHotbUJ0dThlQkZrNnBGTzE3cHhmY3RUWXdELTJKdlB0WG1pOWxDLU4wa182anlnbTQ2YnBSekxyZ1dkMEM3RGxiYjBTSWl5TlU0a1liZTZSLTNQdk8zeEwtRWZnRG5nY1ZEY0hqX0RuTURxdlctaUExbmhVVVc5dFJHa1dmLUhsbWRUX1poVHQtdFB6U0xKMVlDc251OTJVbjdVVUt2aWpzMVpjZmc?oc=5",
-      "summary": "WATCH: xQc tried to build a Snowboarding game solely relying on AI Swarms then ended up deleting it after The Economic Times",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Game engines",
-      "section": "games",
-      "category": "Engines & tools",
-      "published": "2026-12-14T10:14:59+00:00",
-      "published_ts": 1797243299.0,
-      "score": 3
     },
     {
       "title": "CNA Explains: What's behind the recent wave of cyberattacks?",
@@ -1410,6 +1386,18 @@
       "published": "2026-12-14T08:08:00+00:00",
       "published_ts": 1797235680.0,
       "score": 2
+    },
+    {
+      "title": "Rocksteady’s Next Batman: Arkham Game Is Reportedly Targeting Late 2028 (with Possible Slip to 2029) on Unreal Engine 5, With Roger Craig Smith as Batman - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFBwZ092UUdGWG1nQUVZeUFta19lbkFPdWNPZklVbHE0U3dTTjVyRnVVbklfclJpam5jYUZqTXlFSHBwd1ZZMHZGcmhLd2dBR0d5ZlFOTWJndEg4b0xaaEVyVHlaZWt0elNkbkN0dHdPdDcxcHZiR3dUdWtJSG1VbWVWQm9xbXpFdzRsMzNR0gGTAUFVX3lxTE5TdGt0aFNaUC1xRk1ablpPQkN1UExhVlZOR1k1dkNXVnI3WTNfMFFocVZqWVlSaWt1ejdVaTluUmN0Q3ZpU0l2MkNSaVg2b011X0s3QmN5VWc3WVBtTGJPTDh2T0tEWEthTXRRSWstZjlYOGpLU2NSOVY3Rll4VjA2YWM5YVVLU0sydXk2U0tBSU5YQQ?oc=5",
+      "summary": "Rocksteady’s Next Batman: Arkham Game Is Reportedly Targeting Late 2028 (with Possible Slip to 2029) on Unreal Engine 5, With Roger Craig Smith as Batman Wccftech",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Game engines",
+      "section": "games",
+      "category": "Engines & tools",
+      "published": "2026-12-14T08:00:00+00:00",
+      "published_ts": 1797235200.0,
+      "score": 3
     },
     {
       "title": "Malaysian singers Hael Husaini and Dayang Nurfaizah confirm marriage after months of speculation",
@@ -1592,6 +1580,18 @@
       "score": 2
     },
     {
+      "title": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVhWaGxPclhlUkI1M0QyNVdXYlVQRFZ0YmVtVGREajF1NVhOZU1YTFlESF8tc3UyTGpseWtlSjJBQ3dJMmExMWRrRzI1aDJkaHJKUkZ6cC1QOTVTaHdkS1dkZXdjY0FrandhY0p1eGlJenVWLThrbDZEdW1TS2JmTHUzX2xwdXplNXhqWXA1enR4cWh2T3hXN2RJUVR3SDBYazM1a2F5SnY4NFExZXBDY2pmeXpjUk5YZXl3ZmhPanNuUEM3NWxNVV9naUxXbnJvV1h6dXNuemVhTjRnZkJUYWxPMNIB6AFBVV95cUxPbFNwWnZEX09NQ2xkTEJ3bVpVTENycGFtSjFfMVNLVldzSzExeWJic3lkVUZHb1gwVjRVRWR0S0RNcnBfalN6UjB1dHduRm16cUNOV0F0MU1QUU9CVm9BNEhnRHdvMEdIUVI3QU8zbWxfU2EtcG44cVA4TVV1NzdqVFpYRTJfVm1QaE1rOHgwYmFud3MzWTZEMDdDNlZ2UHlBY0Q5LTBJOGFPTFJ3SkRZb1dkZTI5cjZOelZ6cnJ4MmlBZkdxaHp5UTRXV2lNVWI3VXByWWwzSF9LYUhURlk2ekkyTjVzM1B2?oc=5",
+      "summary": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' The Times of India",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Geopolitics",
+      "section": "world",
+      "category": "Geopolitics",
+      "published": "2026-12-14T04:31:01+00:00",
+      "published_ts": 1797222661.0,
+      "score": 2
+    },
+    {
       "title": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
       "url": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
       "summary": "When the authorities seized the stash but could not move it due to its sheer volume, Chua Wee Ming hatched a plot to retrieve the vapes – only for his accomplices to be caught by officers guarding the warehouse.",
@@ -1754,8 +1754,8 @@
       "price": 127.53,
       "currency": "USD",
       "price_usd": 127.53,
-      "price_sgd": 165.7635,
-      "usd_sgd": 1.2998,
+      "price_sgd": 165.7597,
+      "usd_sgd": 1.29977,
       "change_pct": 1.56,
       "week_change_pct": -8.13,
       "sparkline": [
@@ -1782,13 +1782,13 @@
     },
     {
       "symbol": "D05.SI",
-      "price": 61.6,
+      "price": 61.51,
       "currency": "SGD",
-      "price_usd": 47.3919,
-      "price_sgd": 61.6,
-      "usd_sgd": 1.2998,
-      "change_pct": -1.3,
-      "week_change_pct": -5.95,
+      "price_usd": 47.3238,
+      "price_sgd": 61.51,
+      "usd_sgd": 1.29977,
+      "change_pct": -1.44,
+      "week_change_pct": -6.09,
       "sparkline": [
         67.7,
         66.94,
@@ -1809,7 +1809,7 @@
         64.84,
         62.12,
         62.41,
-        61.6
+        61.51
       ]
     }
   ],
