@@ -1,5 +1,8 @@
 name: Build daily MorningAffairs digest
 on:
+  push:
+    paths-ignore:
+      - 'docs/data.json'
   schedule:
     # 00:10 UTC = 08:10 Singapore time. GitHub scheduled jobs are best-effort.
     - cron: '10 0 * * *'
