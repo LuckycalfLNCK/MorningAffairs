@@ -1,0 +1,11 @@
+{
+  "generated_at": null,
+  "period": {
+    "label": "Awaiting first collection"
+  },
+  "items": [],
+  "markets": [],
+  "notes": [
+    "Run scripts/collect.py to populate this dashboard."
+  ]
+}
