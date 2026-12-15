@@ -20,3 +20,29 @@ aside{width:100%;max-width:280px;justify-self:end}
 .stat b{font-size:12px}
 @media(max-width:900px){.content-grid{grid-template-columns:minmax(0,1fr)}aside{max-width:none;justify-self:stretch;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}
 @media(max-width:600px){main{padding-left:13px;padding-right:13px}.topbar{padding-left:13px;padding-right:13px}.calendar{max-width:100%}.cal-day{max-width:24px}}
+
+/* Compact sidebar and half-size check-in calendar */
+.content-grid{grid-template-columns:minmax(0,1fr) 168px;gap:20px}
+aside{max-width:168px}
+.sidecard{padding:10px}
+.sidecard h3{font-size:14px;margin-bottom:5px}
+.market-sidecard .quote{padding:7px;gap:3px 5px}
+.market-sidecard .quote-name{font-size:11px}
+.market-sidecard .quote-values{font-size:9px}
+.market-sidecard .quote-change{font-size:10px}
+.market-sidecard .spark{height:25px}
+.calendar{max-width:95px;gap:2px;margin:5px 0 6px}
+.cal-label{font-size:6px;padding:0}
+.cal-day{max-width:10px;font-size:6px;border-radius:2px}
+.calendar-month{font-size:9px;margin-bottom:1px}
+.checkin-intro{font-size:10px;line-height:1.35;margin:1px 0 3px}
+.checkinbtn{padding:4px 6px;font-size:9px}
+#checkinStatus{font-size:9px;line-height:1.35;margin-top:4px}
+.stats{gap:4px;margin-top:6px}
+.stat{padding:4px 6px}
+.stat b{font-size:11px}
+.stat span{font-size:9px}
+.sidecard .secondarybtn{font-size:9px;padding:6px 7px;white-space:normal}
+.sidecard .fine{font-size:9px;line-height:1.35}
+@media(max-width:900px){.content-grid{grid-template-columns:minmax(0,1fr)}aside{max-width:none;justify-self:stretch;grid-template-columns:repeat(auto-fit,minmax(168px,1fr))}.calendar{max-width:95px}}
+@media(max-width:600px){.calendar{max-width:95px}.cal-day{max-width:10px}}
