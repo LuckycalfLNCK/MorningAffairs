@@ -101,7 +101,9 @@
   "bluesky_handles": [],
   "tickers": [
     "NVDA",
-    "D05.SI"
+    "TTWO",
+    "D05.SI",
+    "O39.SI"
   ],
   "developers": []
 }
