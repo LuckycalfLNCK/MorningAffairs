@@ -2,23 +2,106 @@
   "window_hours": 36,
   "max_items_per_feed": 35,
   "feeds": [
-    {"name":"Steam News","section":"games","category":"Steam announcements","url":"https://store.steampowered.com/feeds/news/?l=english"},
-    {"name":"Game Developer","section":"games","category":"Development & industry","url":"https://www.gamedeveloper.com/rss.xml"},
-    {"name":"Google News · Indie development","section":"games","category":"Indie development","url":"https://news.google.com/rss/search?q=indie+game+development+OR+indie+game+studio&hl=en-SG&gl=SG&ceid=SG:en"},
-    {"name":"Google News · Game engines","section":"games","category":"Engines & tools","url":"https://news.google.com/rss/search?q=Unity+OR+Unreal+Engine+OR+Godot+game+development&hl=en-SG&gl=SG&ceid=SG:en"},
-    {"name":"CNA · Singapore","section":"world","category":"Singapore","url":"https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416"},
-    {"name":"CNA · World","section":"world","category":"World affairs","url":"https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311"},
-    {"name":"CNA · Asia","section":"world","category":"Asia","url":"https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"},
-    {"name":"CNA · Business","section":"finance","category":"Business & economy","url":"https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936"},
-    {"name":"Google News · Geopolitics","section":"world","category":"Geopolitics","url":"https://news.google.com/rss/search?q=geopolitics+OR+international+politics&hl=en-SG&gl=SG&ceid=SG:en"},
-    {"name":"Google News · DBS","section":"finance","category":"DBS","url":"https://news.google.com/rss/search?q=DBS+Group+Holdings&hl=en-SG&gl=SG&ceid=SG:en"},
-    {"name":"Google News · NVIDIA","section":"finance","category":"NVIDIA","url":"https://news.google.com/rss/search?q=NVIDIA+NVDA&hl=en-SG&gl=SG&ceid=SG:en"},
-    {"name":"Reddit · gamedev","section":"social","category":"Reddit · r/gamedev","url":"https://www.reddit.com/r/gamedev/.rss"},
-    {"name":"Reddit · indiegames","section":"social","category":"Reddit · r/IndieGaming","url":"https://www.reddit.com/r/IndieGaming/.rss"},
-    {"name":"YouTube · indie game dev","section":"social","category":"YouTube · indie development","url":"https://www.youtube.com/feeds/videos.xml?search_query=indie+game+development"},
-    {"name":"Mastodon · gamedev","section":"social","category":"Mastodon · #gamedev","url":"https://mastodon.social/tags/gamedev.rss"}
+    {
+      "name": "Steam News",
+      "section": "games",
+      "category": "Steam announcements",
+      "url": "https://store.steampowered.com/feeds/news/?l=english"
+    },
+    {
+      "name": "Game Developer",
+      "section": "games",
+      "category": "Development & industry",
+      "url": "https://www.gamedeveloper.com/rss.xml"
+    },
+    {
+      "name": "Google News · Indie development",
+      "section": "games",
+      "category": "Indie development",
+      "url": "https://news.google.com/rss/search?q=indie+game+development+OR+indie+game+studio&hl=en-SG&gl=SG&ceid=SG:en"
+    },
+    {
+      "name": "Google News · Game engines",
+      "section": "games",
+      "category": "Engines & tools",
+      "url": "https://news.google.com/rss/search?q=Unity+OR+Unreal+Engine+OR+Godot+game+development&hl=en-SG&gl=SG&ceid=SG:en"
+    },
+    {
+      "name": "CNA · Singapore",
+      "section": "world",
+      "category": "Singapore",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416"
+    },
+    {
+      "name": "CNA · World",
+      "section": "world",
+      "category": "World affairs",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311"
+    },
+    {
+      "name": "CNA · Asia",
+      "section": "world",
+      "category": "Asia",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"
+    },
+    {
+      "name": "CNA · Business",
+      "section": "finance",
+      "category": "Business & economy",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936"
+    },
+    {
+      "name": "Google News · Geopolitics",
+      "section": "world",
+      "category": "Geopolitics",
+      "url": "https://news.google.com/rss/search?q=geopolitics+OR+international+politics&hl=en-SG&gl=SG&ceid=SG:en"
+    },
+    {
+      "name": "Google News · DBS",
+      "section": "finance",
+      "category": "DBS",
+      "url": "https://news.google.com/rss/search?q=DBS+Group+Holdings&hl=en-SG&gl=SG&ceid=SG:en"
+    },
+    {
+      "name": "Google News · NVIDIA",
+      "section": "finance",
+      "category": "NVIDIA",
+      "url": "https://news.google.com/rss/search?q=NVIDIA+NVDA&hl=en-SG&gl=SG&ceid=SG:en"
+    },
+    {
+      "name": "Reddit · gamedev",
+      "section": "social",
+      "category": "Reddit · r/gamedev",
+      "url": "https://www.reddit.com/r/gamedev/.rss"
+    },
+    {
+      "name": "Reddit · indiegames",
+      "section": "social",
+      "category": "Reddit · r/IndieGaming",
+      "url": "https://www.reddit.com/r/IndieGaming/.rss"
+    },
+    {
+      "name": "YouTube · indie game dev",
+      "section": "social",
+      "category": "YouTube · indie development",
+      "url": "https://www.youtube.com/feeds/videos.xml?search_query=indie+game+development"
+    },
+    {
+      "name": "Mastodon · gamedev",
+      "section": "social",
+      "category": "Mastodon · #gamedev",
+      "url": "https://mastodon.social/tags/gamedev.rss"
+    }
   ],
-  "bluesky_search_terms": ["indie game dev", "game development", "gamedev"],
+  "bluesky_search_terms": [
+    "indie game dev",
+    "game development",
+    "gamedev"
+  ],
   "bluesky_handles": [],
-  "tickers": ["NVDA", "D05.SI"]
+  "tickers": [
+    "NVDA",
+    "D05.SI"
+  ],
+  "developers": []
 }
