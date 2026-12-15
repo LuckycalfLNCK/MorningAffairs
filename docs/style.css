@@ -84,3 +84,13 @@ aside{max-width:168px}
   .calendar{max-width:none}
   .cal-day{max-width:none}
 }
+
+/* Calendar grows downward inside the existing sidebar width */
+@media(min-width:901px){
+  .calendar{width:140px;max-width:140px;grid-template-columns:repeat(7,18px);column-gap:2px;row-gap:4px}
+  .cal-day{width:18px;max-width:18px;height:27px;aspect-ratio:auto;justify-self:center}
+}
+@media(min-width:901px) and (max-width:1100px){
+  .calendar{width:126px;max-width:126px;grid-template-columns:repeat(7,16px);column-gap:2px}
+  .cal-day{width:16px;max-width:16px;height:25px}
+}
