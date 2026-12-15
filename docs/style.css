@@ -71,3 +71,16 @@ aside{max-width:168px}
   aside .sidecard{padding:8px}
   .calendar{max-width:126px}
 }
+
+/* Let the check-in calendar use the full card width and grow vertically */
+@media(min-width:901px){
+  .calendar{width:100%;max-width:none;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;margin:7px 0 9px}
+  .cal-day{width:100%;max-width:none;aspect-ratio:1;font-size:8px;justify-self:stretch}
+  .cal-label{font-size:8px;padding:1px 0 3px}
+  .calendar-month{font-size:10px;margin-bottom:3px}
+  .checkinbtn{margin-top:2px}
+}
+@media(min-width:901px) and (max-width:1100px){
+  .calendar{max-width:none}
+  .cal-day{max-width:none}
+}
