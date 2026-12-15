@@ -1,48 +1,34 @@
-# GameScope — free personal news & game-development dashboard
+# MorningAffairs — your personal morning briefing
 
-A static dashboard plus a Python collector. No paid API or AI key is required.
+A free static dashboard and scheduled collector for game development, developer communities, Singapore and world news, and your market watchlist.
 
-## What it collects
-- Steam's public news feed and Game Developer RSS
-- Google News RSS searches for indie game development, engines, geopolitics, DBS and NVIDIA
-- CNA Singapore, World, Asia and Business RSS feeds
-- Reddit RSS for r/gamedev and r/IndieGaming
-- YouTube search RSS and Mastodon #gamedev RSS
-- Public Bluesky search results (best-effort; API availability/rate limits can change)
-- Best-effort Yahoo Finance chart quotes for NVDA and D05.SI
+## Features
+- Dark blue/slate theme with bright category, source, and user-list tags.
+- Personal greeting, name, and rotating motivational line.
+- Top-of-page quick summary assembled from priority headlines (no paid AI API).
+- RSS/Atom source list, Bluesky search and followed Bluesky handles.
+- Ticker cards with USD and SGD equivalents, daily/weekly percentage moves, and a one-month sparkline.
+- Browser-saved preferences and settings for feeds, developers and tickers.
+- Manual workflow dispatch and scheduled daily collection at 00:10 UTC (08:10 Singapore time).
 
-## Important limitations
-- Version 1 uses extractive snippets, not generative AI summaries. This keeps it genuinely free and avoids API keys.
-- X/Twitter is not included in automated collection: there is no dependable official free public search feed. Add links manually or use X's own lists/bookmarks.
-- Reddit and social APIs can rate-limit or change. The collector skips a failed source rather than stopping the entire digest.
-- The time window starts at midnight Singapore time on the previous calendar day and runs through collection time. It includes overnight/current-morning items as well as yesterday.
-- Market prices are best-effort and may be delayed. They are not trading-grade data.
-- A public GitHub Pages site means the collected digest is public. Do not add private information or secrets to the repository.
+## Run / deploy
+This is a static GitHub Pages site. It requires no paid hosting or API key.
+1. GitHub repository Settings → Pages → Deploy from branch → `main` → `/docs`.
+2. Enable Actions. The workflow is `Build daily MorningAffairs digest`.
+3. Scheduled collection is 00:10 UTC (08:10 SGT), best-effort, not guaranteed exact.
+4. To collect immediately, open Actions → Build daily MorningAffairs digest → Run workflow.
 
-## Run locally (Windows)
-1. Install Python 3.11+ if permitted on your workstation.
-2. Extract the project folder.
-3. Open Command Prompt in the folder and run:
-   ```bat
-   py -m venv .venv
-   .venv\Scripts\activate
-   pip install -r requirements.txt
-   python scripts\collect.py
-   py -m http.server 8000 --directory docs
-   ```
-4. Open http://localhost:8000
+## Settings and personalisation
+- Name, greeting style, and quote style are saved in this browser's local storage.
+- Add/remove RSS sources, developer identities and ticker symbols in Settings.
+- **Export collector config** downloads a JSON configuration file. To make source/ticker/developer changes affect the scheduled collector, replace `config/sources.json` with the exported file in the repository, then run the workflow. This manual sync is necessary because GitHub Pages is static and cannot safely write to the repository.
+- Bluesky developer handles are queried by public search. For YouTube, Mastodon, Reddit, or developer blogs, add their public RSS/Atom feed URL as a source. X/Twitter public search is not automatically collected.
 
-## Publish and automate for free
-1. Create a **public** GitHub repository and upload the project contents.
-2. In repository Settings → Pages, select **Deploy from a branch**, branch `main`, folder `/docs`.
-3. In Actions, enable workflows. Run **Build daily GameScope digest** once manually to test.
-4. The scheduled workflow runs at 00:10 UTC (08:10 Singapore time) and updates `docs/data.json`. GitHub's scheduler is best-effort, not an exact-time SLA. Check the dashboard's last-updated timestamp before relying on it.
+## Market data
+Yahoo Finance chart data is best-effort and may be delayed. USD/SGD conversion is also fetched from Yahoo Finance. The sparkline uses up to one month of daily closes. Market cards are informational, not trading-grade.
 
-## Personalising sources
-Edit `config/sources.json`:
-- Add RSS sources to `feeds` with `name`, `section`, `category`, and `url`.
-- Add Bluesky search phrases to `bluesky_search_terms`.
-- Add Bluesky handles to `bluesky_handles` (reserved for future per-profile collector support).
-- Add ticker symbols to `tickers` (Yahoo Finance symbols, e.g. `NVDA`, `D05.SI`).
-
-Sections supported: `games`, `social`, `world`, `finance`.
+## Limitations
+- RSS, Bluesky and Yahoo Finance public endpoints may change or rate-limit.
+- The quick paragraph is a headline/snippet digest, not a generated analysis or fact-check.
+- GitHub Actions schedules are best-effort; the dashboard may not be refreshed by precisely 08:45 SGT.
+- Public GitHub Pages means collected data and source configuration are public. Do not add private information or secrets.
