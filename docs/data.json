@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-15T09:55:58.653738+08:00",
+  "generated_at": "2026-12-15T10:08:16.343226+08:00",
   "period": {
     "start": "2026-12-14T00:00:00+08:00",
-    "end": "2026-12-15T09:55:58.653738+08:00",
+    "end": "2026-12-15T10:08:16.343226+08:00",
     "label": "14 Dec – 15 Dec 2026 SGT"
   },
-  "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker Unreal Engine 5.9 has been released, featuring support for AI agents - Game World Observer",
+  "quick_summary": "This morning: Epic Games releases Unreal Engine 5.9 with AI tools for developers - Chosunbiz Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카 The Best Indie Games: Hidden Gems & Cult Classics from the Finest Indie Game Studios - Rogueliker",
   "items": [
+    {
+      "title": "Fallout 4 Major Next-Gen Graphics Mods Released And Available Now",
+      "url": "https://store.steampowered.com/news/group/38666666/view/677391786182707349",
+      "summary": "Fallout 4 is frequently getting updates, expansions, and new content thanks to both Bethesda's continued work on the game and the abundance of fan-made content uploaded to the Creations shop and available for free online. Of course, this is a huge boon for fans of this 11-year-old release who continue to pour hundreds of hours into its fascinating and richly detailed post-apocalyptic open-world.",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Steam News",
+      "section": "games",
+      "category": "Steam announcements",
+      "published": "2026-12-15T02:01:19+00:00",
+      "published_ts": 1797300079.0,
+      "score": 3
+    },
+    {
+      "title": "Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles - 게임메카",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IcGF6WTAxR1hWODJJMnFHUHlWd09uZ3hvUGczTVBrTWh2amRaVlFJWTVyaVhoLTlVZVgtUFpBZlBicDJDdEM4eUxLOGpxUnlyWTEyd1o0Ykltc3RK?oc=5",
+      "summary": "Stardust: Stars and Witches, a domestic indie game with a Farland Tactics feel, released on consoles 게임메카",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Indie development",
+      "section": "games",
+      "category": "Indie development",
+      "published": "2026-12-15T01:52:15+00:00",
+      "published_ts": 1797299535.0,
+      "score": 4
+    },
     {
       "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
       "url": "https://store.steampowered.com/news/group/9869/view/693154271938480453",
@@ -377,18 +401,6 @@
       "category": "Indie development",
       "published": "2026-12-14T21:31:30+00:00",
       "published_ts": 1797283890.0,
-      "score": 3
-    },
-    {
-      "title": "World of Warcraft: Forever Players Discover First Legendary In The Game",
-      "url": "https://store.steampowered.com/news/group/1450625/view/714546370169538958",
-      "summary": "World of Warcraft: Forever players have reportedly discovered the game's first Legendary weapon, marking an important milestone for the community. Legendary equipment has always played a special role in World of Warcraft , often representing some of the most memorable achievements players can pursue.",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Steam News",
-      "section": "games",
-      "category": "Steam announcements",
-      "published": "2026-12-14T21:31:26+00:00",
-      "published_ts": 1797283886.0,
       "score": 3
     },
     {
@@ -1124,6 +1136,18 @@
       "score": 1
     },
     {
+      "title": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 - TwistedVoxel",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoUENyYTFqeHBCc1JPb2VTbEJQLXltcmdycG9IUzdja2VJMEQ4NUE2SEMxLVFRQlpaTWFGSlM1b0tzWl9qLUJnSXJBOU1nTkQwNGlMVXFFTWRzZmJCMXM5dHh4aW9HeHN5aGNPcVg1V3ZneWc3cFVYOFNMRGdQZw?oc=5",
+      "summary": "Rocket League Reportedly Moving to Unreal Engine 6 With Season 26 in March 2027 TwistedVoxel",
+      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
+      "source": "Google News · Game engines",
+      "section": "games",
+      "category": "Engines & tools",
+      "published": "2026-12-14T11:11:43+00:00",
+      "published_ts": 1797246703.0,
+      "score": 3
+    },
+    {
       "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
       "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991",
       "summary": "Open the source for the full announcement or discussion.",
@@ -1388,18 +1412,6 @@
       "score": 2
     },
     {
-      "title": "Rocksteady’s Next Batman: Arkham Game Is Reportedly Targeting Late 2028 (with Possible Slip to 2029) on Unreal Engine 5, With Roger Craig Smith as Batman - Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFBwZ092UUdGWG1nQUVZeUFta19lbkFPdWNPZklVbHE0U3dTTjVyRnVVbklfclJpam5jYUZqTXlFSHBwd1ZZMHZGcmhLd2dBR0d5ZlFOTWJndEg4b0xaaEVyVHlaZWt0elNkbkN0dHdPdDcxcHZiR3dUdWtJSG1VbWVWQm9xbXpFdzRsMzNR0gGTAUFVX3lxTE5TdGt0aFNaUC1xRk1ablpPQkN1UExhVlZOR1k1dkNXVnI3WTNfMFFocVZqWVlSaWt1ejdVaTluUmN0Q3ZpU0l2MkNSaVg2b011X0s3QmN5VWc3WVBtTGJPTDh2T0tEWEthTXRRSWstZjlYOGpLU2NSOVY3Rll4VjA2YWM5YVVLU0sydXk2U0tBSU5YQQ?oc=5",
-      "summary": "Rocksteady’s Next Batman: Arkham Game Is Reportedly Targeting Late 2028 (with Possible Slip to 2029) on Unreal Engine 5, With Roger Craig Smith as Batman Wccftech",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Game engines",
-      "section": "games",
-      "category": "Engines & tools",
-      "published": "2026-12-14T08:00:00+00:00",
-      "published_ts": 1797235200.0,
-      "score": 3
-    },
-    {
       "title": "Malaysian singers Hael Husaini and Dayang Nurfaizah confirm marriage after months of speculation",
       "url": "https://www.channelnewsasia.com/lifestyle/entertainment/hael-husaini-dayang-nurfaizah-marriage-wedding-2026-6714566",
       "summary": "They tied the knot on Jun 12 but only made their marriage public on Dec 13.",
@@ -1580,18 +1592,6 @@
       "score": 2
     },
     {
-      "title": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVhWaGxPclhlUkI1M0QyNVdXYlVQRFZ0YmVtVGREajF1NVhOZU1YTFlESF8tc3UyTGpseWtlSjJBQ3dJMmExMWRrRzI1aDJkaHJKUkZ6cC1QOTVTaHdkS1dkZXdjY0FrandhY0p1eGlJenVWLThrbDZEdW1TS2JmTHUzX2xwdXplNXhqWXA1enR4cWh2T3hXN2RJUVR3SDBYazM1a2F5SnY4NFExZXBDY2pmeXpjUk5YZXl3ZmhPanNuUEM3NWxNVV9naUxXbnJvV1h6dXNuemVhTjRnZkJUYWxPMNIB6AFBVV95cUxPbFNwWnZEX09NQ2xkTEJ3bVpVTENycGFtSjFfMVNLVldzSzExeWJic3lkVUZHb1gwVjRVRWR0S0RNcnBfalN6UjB1dHduRm16cUNOV0F0MU1QUU9CVm9BNEhnRHdvMEdIUVI3QU8zbWxfU2EtcG44cVA4TVV1NzdqVFpYRTJfVm1QaE1rOHgwYmFud3MzWTZEMDdDNlZ2UHlBY0Q5LTBJOGFPTFJ3SkRZb1dkZTI5cjZOelZ6cnJ4MmlBZkdxaHp5UTRXV2lNVWI3VXByWWwzSF9LYUhURlk2ekkyTjVzM1B2?oc=5",
-      "summary": "Trump's Family Politics Spark 'Meritocracy' Questions: 'Ivanka For UN Job' The Times of India",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · Geopolitics",
-      "section": "world",
-      "category": "Geopolitics",
-      "published": "2026-12-14T04:31:01+00:00",
-      "published_ts": 1797222661.0,
-      "score": 2
-    },
-    {
       "title": "Jail for mastermind behind S$12 million vape smuggling operation who tried to retrieve the goods from HSA",
       "url": "https://www.channelnewsasia.com/singapore/mastermind-12-million-vape-hsa-retrieve-6714111",
       "summary": "When the authorities seized the stash but could not move it due to its sheer volume, Chua Wee Ming hatched a plot to retrieve the vapes – only for his accomplices to be caught by officers guarding the warehouse.",
@@ -1676,18 +1676,6 @@
       "score": 2
     },
     {
-      "title": "High Gross Margin, Still a Loss: Anthropic and Nvidia Do Not Keep Profit the Same Way - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDVoT0h1QVdZSUJ1Rjd5UHRzWTd2dGtMMlN4V0gwbFBPd3BwbnA2M3hMdmZ0d3ZMVklEcV9wb2k2RVhfcG93N0EwZjREZm1nODR0R0VxVWQ3QjZFd2FMLVlqdGR5QlZiZEUwUldKWjN5SEc0dnZBeGdQSDVTWW5EeFdFYmpSRW5zZ1lXYjlhemlpcDllc2szSmJ2VFJvQTctR3dxaUlfZVdLZF9Z?oc=5",
-      "summary": "High Gross Margin, Still a Loss: Anthropic and Nvidia Do Not Keep Profit the Same Way Moomoo",
-      "why": "Selected from your MorningAffairs sources. Open the original for full context.",
-      "source": "Google News · NVIDIA",
-      "section": "finance",
-      "category": "NVIDIA",
-      "published": "2026-12-14T02:16:34+00:00",
-      "published_ts": 1797214594.0,
-      "score": 1
-    },
-    {
       "title": "Bangkok urges residents to work from home, drive less as air pollution worsens",
       "url": "https://www.channelnewsasia.com/asia/bangkok-air-quality-pollution-work-home-6713936",
       "summary": "PM2.5 concentrations exceeded Thailand's safety threshold in 11 Bangkok districts on Monday (Dec 14) morning.",
@@ -1766,8 +1754,8 @@
       "price": 127.53,
       "currency": "USD",
       "price_usd": 127.53,
-      "price_sgd": 165.7469,
-      "usd_sgd": 1.29967,
+      "price_sgd": 165.7635,
+      "usd_sgd": 1.2998,
       "change_pct": 1.56,
       "week_change_pct": -8.13,
       "sparkline": [
@@ -1794,13 +1782,13 @@
     },
     {
       "symbol": "D05.SI",
-      "price": 61.59,
+      "price": 61.6,
       "currency": "SGD",
-      "price_usd": 47.389,
-      "price_sgd": 61.59,
-      "usd_sgd": 1.29967,
-      "change_pct": -1.31,
-      "week_change_pct": -5.97,
+      "price_usd": 47.3919,
+      "price_sgd": 61.6,
+      "usd_sgd": 1.2998,
+      "change_pct": -1.3,
+      "week_change_pct": -5.95,
       "sparkline": [
         67.7,
         66.94,
@@ -1821,7 +1809,7 @@
         64.84,
         62.12,
         62.41,
-        61.59
+        61.6
       ]
     }
   ],
