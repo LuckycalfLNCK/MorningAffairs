@@ -1,34 +1,52 @@
-# MorningAffairs — your personal morning briefing
+# MorningAffairs
 
-A free static dashboard and scheduled collector for game development, developer communities, Singapore and world news, and your market watchlist.
+**A personal morning briefing for games, development, current affairs, and the markets.**
 
-## Features
-- Dark blue/slate theme with bright category, source, and user-list tags.
-- Personal greeting, name, and rotating motivational line.
-- Top-of-page quick summary assembled from priority headlines (no paid AI API).
-- RSS/Atom source list, Bluesky search and followed Bluesky handles.
-- Ticker cards with USD and SGD equivalents, daily/weekly percentage moves, and a one-month sparkline.
-- Browser-saved preferences and settings for feeds, developers and tickers.
-- Manual workflow dispatch and scheduled daily collection at 00:10 UTC (08:10 Singapore time).
+MorningAffairs is a free, browser-based news dashboard that brings together the stories and signals worth checking at the start of the day. It combines gaming and indie-development coverage with developer-community updates, Singapore and world news, and a compact view of selected market tickers.
 
-## Run / deploy
-This is a static GitHub Pages site. It requires no paid hosting or API key.
-1. GitHub repository Settings → Pages → Deploy from branch → `main` → `/docs`.
-2. Enable Actions. The workflow is `Build daily MorningAffairs digest`.
-3. Scheduled collection is 00:10 UTC (08:10 SGT), best-effort, not guaranteed exact.
-4. To collect immediately, open Actions → Build daily MorningAffairs digest → Run workflow.
+The project is designed to be lightweight and easy to access: the dashboard is a static site hosted on GitHub Pages, while a scheduled GitHub Actions workflow gathers public-source updates and refreshes the daily digest.
 
-## Settings and personalisation
-- Name, greeting style, and quote style are saved in this browser's local storage.
-- Add/remove RSS sources, developer identities and ticker symbols in Settings.
-- **Export collector config** downloads a JSON configuration file. To make source/ticker/developer changes affect the scheduled collector, replace `config/sources.json` with the exported file in the repository, then run the workflow. This manual sync is necessary because GitHub Pages is static and cannot safely write to the repository.
-- Bluesky developer handles are queried by public search. For YouTube, Mastodon, Reddit, or developer blogs, add their public RSS/Atom feed URL as a source. X/Twitter public search is not automatically collected.
+## What it brings together
 
-## Market data
-Yahoo Finance chart data is best-effort and may be delayed. USD/SGD conversion is also fetched from Yahoo Finance. The sparkline uses up to one month of daily closes. Market cards are informational, not trading-grade.
+- **Games and indie development** — coverage across studios, developers, engines, platforms, and the wider games industry, with an emphasis on independent creators.
+- **Developer communities** — public updates from sources such as Bluesky, Reddit, YouTube, Mastodon, and developer blogs where public feeds are available.
+- **World and Singapore news** — a general current-affairs view alongside the gaming and development coverage.
+- **Market watchlist** — selected ticker prices, daily and weekly movement, SGD equivalents where available, and recent price trends.
+- **Daily briefing** — a quick headline-led summary to help surface the day's notable stories.
+- **Personal dashboard** — configurable greeting and presentation preferences, source and ticker settings, and a daily check-in calendar.
 
-## Limitations
-- RSS, Bluesky and Yahoo Finance public endpoints may change or rate-limit.
-- The quick paragraph is a headline/snippet digest, not a generated analysis or fact-check.
-- GitHub Actions schedules are best-effort; the dashboard may not be refreshed by precisely 08:45 SGT.
-- Public GitHub Pages means collected data and source configuration are public. Do not add private information or secrets.
+## How it works
+
+MorningAffairs collects public information from RSS and Atom feeds, Bluesky public search, and Yahoo Finance market data. A GitHub Actions workflow runs the collector and updates the dashboard's data file. GitHub Pages serves the resulting static site.
+
+The dashboard stores personal display preferences in the browser. Market quotes and public feeds are best-effort and may be delayed, unavailable, or rate-limited by their providers.
+
+## Technology
+
+- HTML, CSS, and JavaScript for the dashboard.
+- Python for scheduled data collection.
+- RSS/Atom and public Bluesky endpoints for news and community updates.
+- Yahoo Finance chart data for market information.
+- GitHub Actions for automation and GitHub Pages for hosting.
+
+## Project structure
+
+```
+docs/                  Dashboard interface and published data
+  index.html
+  style.css
+  app.js
+scripts/               Data collection
+config/                Collector source configuration
+.github/workflows/     Scheduled collection and deployment workflows
+```
+
+## Live dashboard
+
+[Open MorningAffairs](https://luckycalflnck.github.io/MorningAffairs/)
+
+## Notes
+
+MorningAffairs is a personal information dashboard, not a news publisher or financial service. Headlines and summaries reflect the public sources collected by the project; they are not independently fact-checked. Market information is for general reference and is not intended for trading decisions.
+
+The project is free to use as configured, but availability depends on the public services and GitHub Actions scheduling it relies on.
